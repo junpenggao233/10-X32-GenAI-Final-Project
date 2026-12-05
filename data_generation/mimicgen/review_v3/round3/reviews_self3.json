@@ -1,0 +1,67 @@
+[
+ {
+  "id": "mimicgen_coffee_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pod held just above the holder at f0, lowered in and released; lid pushed, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further, released by f40; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further, released by f40; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_197_agentview",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further, released by f40; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_197_threequarter",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further, released by f40; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_373_agentview",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further, released by f40; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_373_threequarter",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further, released by f40; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_22_threequarter",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_88_agentview",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_88_threequarter",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_570_agentview",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further; gripper then presses the switch (agentview tilt at f120)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_570_threequarter",
+  "result": "pass",
+  "note": "viewed by the mimicgen agent: pot about half or more on the red mat at f0, slid a little further; gripper then presses the switch (agentview tilt at f120)."
+ }
+]

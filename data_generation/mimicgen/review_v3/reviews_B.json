@@ -1,0 +1,302 @@
+[
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_197_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated on block; fingers open off knob at f120. Agentview scene matches full first frame."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_307_agentview",
+  "result": "pass",
+  "note": "Held at f0 (fingers closed on knob); lifted, carried over base, seated on block in base; fingers visibly open off knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_482_agentview",
+  "result": "pass",
+  "note": "Held at f0 (fingers closed on knob); lifted, carried over base, seated on block in base; fingers visibly open off knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_197_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried, seated on base; far finger off knob at f120. Threequarter scene matches full first frame."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_307_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, tilted while carried over base, seated at f120; far finger visibly off knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_482_threequarter",
+  "result": "pass",
+  "note": "Held at f0 on table beside base; lifted, carried over base, seated at f120; far finger visibly off knob."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted, carried over base, lowered onto block in base at f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted, carried over base, lowered onto block in base at f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_153_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted, carried over base, lowered onto block in base at f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted, carried over base, lowered onto block in base at f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_22_threequarter",
+  "result": "pass",
+  "note": "Gripper open at f0, closes; piece already over base and partly lowered by f40 (lift implied), seated onto block by f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_153_threequarter",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted, carried over base, lowered onto block in base at f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_66_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; lifted, carried over base, seated on block in base; fingers visibly open off knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_132_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; lifted, carried over base, seated on block in base; fingers visibly open off knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_460_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; lifted, carried over base, seated on block in base; fingers visibly open off knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_66_threequarter",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; lifted, carried over base, seated at f120; far finger visibly off knob."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_132_threequarter",
+  "result": "pass",
+  "note": "Gripper open at f0, closes; lifted, carried over base, seated at f120; far finger visibly off knob."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_460_threequarter",
+  "result": "pass",
+  "note": "Gripper open at f0, closes; lifted, carried over base, seated at f120; far finger visibly off knob."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_88_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_241_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_658_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block; fingers wide open at f120 (release not claimed, not contradicted)."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_88_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_241_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_658_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_548_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_680_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_702_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_548_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_680_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_702_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, lowered onto block in base by f120. Block in base at f0. Scene matches."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_110_agentview",
+  "result": "pass",
+  "note": "Held at f0 (fingers closed on knob); lifted, carried over base, seated on block in base; fingers visibly open off knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_811_agentview",
+  "result": "pass",
+  "note": "Held at f0 (fingers closed on knob); lifted, carried over base, seated on block in base; fingers visibly open off knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_855_agentview",
+  "result": "pass",
+  "note": "Held at f0 (fingers closed on knob); lifted, carried over base, seated on block in base; fingers visibly open off knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_110_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated at f120; far finger visibly separated from knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_811_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated at f120; far finger visibly separated from knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_855_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated at f120; far finger visibly separated from knob at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_592_agentview",
+  "result": "pass",
+  "note": "Held at f0 (block tilted in base; text rightly omits block sentence); lifted, carried, seated; gripper rises open at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_592_threequarter",
+  "result": "pass",
+  "note": "Held at f0 (block tilted in base, not claimed); lifted, carried over base, seated level; gripper clear at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_504_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated on block in base; gripper rises clear and open by f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_504_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated on block in base; gripper rises clear and open by f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_833_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated on block in base; gripper rises clear and open by f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_833_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated on block in base; gripper rises clear and open by f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_373_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted and lowered onto block in base by f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_373_threequarter",
+  "result": "pass",
+  "note": "Open gripper reaches knob at f0, closes; piece lifted, moved, lowered onto block in base by f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_789_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted and lowered onto block in base by f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_789_threequarter",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted and lowered onto block in base by f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_44_agentview",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated on block in base; gripper rises clear and open by f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_44_threequarter",
+  "result": "pass",
+  "note": "Held at f0; lifted, carried over base, seated on block in base; gripper rises clear and open by f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_175_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted, carried over base, lowered onto block in base at f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_175_threequarter",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted, carried over base, lowered onto block in base at f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_570_agentview",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted, carried over base, lowered onto block in base at f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_570_threequarter",
+  "result": "pass",
+  "note": "Gripper open at f0, closes on knob; piece lifted, carried over base, lowered onto block in base at f120. Block in base at f0."
+ },
+ {
+  "id": "mimicgen_square_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "Open gripper closes on handle; nut lifted, lowered around square peg to table; released. Round peg visible. Agentview scene matches."
+ },
+ {
+  "id": "mimicgen_square_d0_demo_329_agentview",
+  "result": "pass",
+  "note": "Open gripper closes on handle; nut lifted, carried, lowered around square peg to table; released. Gray round peg visible."
+ },
+ {
+  "id": "mimicgen_square_d0_demo_599_agentview",
+  "result": "pass",
+  "note": "Gripper reaches handle, nut then moves with it; lifted, lowered around square peg to table; gripper rises open. Round peg visible."
+ },
+ {
+  "id": "mimicgen_square_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "Open gripper closes on handle; nut lifted, lowered around square peg; gripper up, released. Round peg visible. Scene matches."
+ },
+ {
+  "id": "mimicgen_square_d0_demo_329_threequarter",
+  "result": "pass",
+  "note": "Open gripper closes on handle; nut lifted, carried, ends around square peg on table; gripper raised clear. Round peg visible."
+ },
+ {
+  "id": "mimicgen_square_d0_demo_599_threequarter",
+  "result": "pass",
+  "note": "Gripper reaches handle, closes; nut lifted, carried, ends around square peg on table; gripper raised clear. Round peg visible."
+ },
+ {
+  "id": "mimicgen_square_d0_demo_307_agentview",
+  "result": "pass",
+  "note": "Gripper closes on handle; nut lifted, carried, lowered around square peg to table (no release claimed). Round peg visible."
+ },
+ {
+  "id": "mimicgen_square_d0_demo_307_threequarter",
+  "result": "pass",
+  "note": "Open gripper closes on handle; nut lifted, carried, ends around square peg on table. Round peg visible."
+ }
+]

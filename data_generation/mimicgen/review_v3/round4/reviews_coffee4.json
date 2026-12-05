@@ -1,0 +1,82 @@
+[
+ {
+  "id": "mimicgen_coffee_d0_demo_504_agentview",
+  "result": "pass",
+  "note": "Pod held at holder rim at f0, lowered in, released by f80; lid swings down, at f120 tilted on pod, pod band visible under it."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_504_threequarter",
+  "result": "pass",
+  "note": "Pod in gripper at holder rim at f0, lowered in, released; lid down at f120 but raised on pod, gap above rim."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_746_agentview",
+  "result": "pass",
+  "note": "Pod held beside holder (right) at f0, carried in, released; gripper pushes lid; f120 lid tilted on pod, pod band visible."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_746_threequarter",
+  "result": "pass",
+  "note": "Pod held right of and above holder at f0, carried in, released; lid pushed down, f120 slightly raised on pod."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_263_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod near holder (threequarter row shows beside), carried in, released; f120 lid tilted, pod visible under it."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_263_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod beside holder at f0, carried in, released; f120 lid down but raised on pod, clear gap."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_153_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod near holder (threequarter shows beside), carried in, released; lid pushed, f120 slightly tilted on pod."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_153_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod beside holder at f0, carried in, released; lid pushed down, f120 slightly raised, pod top visible."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_680_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod in front of holder at f0 (threequarter shows beside), carried in, released; f120 lid tilted on pod."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_680_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod well right of holder at f0, carried in, released; lid pushed down, f120 raised on pod."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod at holder rim at f0, lowered in, released; lid pushed down, f120 clearly tilted on pod."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_22_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod at/just above rim at f0, lowered in, released; lid pushed, f120 tilted on pod top."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_132_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod at holder rim at f0, lowered in, released; lid pushed down, f120 tilted, pod visible under lid."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_132_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod just above holder at f0, lowered in, released; lid pushed, f120 slightly raised on pod."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_724_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod at holder rim at f0, lowered in, released; lid pushed down, f120 tilted, pod visible under lid."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_724_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod just above holder at f0, lowered in, released; lid pushed, f120 slightly raised on pod."
+ }
+]

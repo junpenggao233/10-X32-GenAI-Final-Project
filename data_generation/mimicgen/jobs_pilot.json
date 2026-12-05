@@ -1,0 +1,7 @@
+[
+ {"task": "stack", "file": "d0", "demo": "demo_727", "camera": "threequarter", "split": "train"},
+ {"task": "stack", "file": "d1", "demo": "demo_23", "camera": "threequarter", "split": "train"},
+ {"task": "coffee", "file": "d0", "demo": "demo_12", "camera": "agentview", "split": "train"},
+ {"task": "hammer_cleanup", "file": "d0", "demo": "demo_5", "camera": "threequarter", "split": "train"},
+ {"task": "threading", "file": "d0", "demo": "demo_33", "camera": "threequarter", "split": "train"}
+]

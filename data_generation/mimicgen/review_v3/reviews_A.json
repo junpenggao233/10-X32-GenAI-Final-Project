@@ -1,0 +1,282 @@
+[
+ {
+  "id": "mimicgen_stack_d1_demo_379_agentview",
+  "result": "pass",
+  "note": "Grasps and lifts red; f120 red held against green's front side, not stacked. Scene text matches full frame."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_603_agentview",
+  "result": "pass",
+  "note": "Grasp f40, lift f80-f100; f120 red held at green's upper edge, offset, not stacked."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_815_agentview",
+  "result": "pass",
+  "note": "Grasp and lift visible; f120 red held at green's top; threequarter view shows it offset to the edge."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_379_threequarter",
+  "result": "pass",
+  "note": "Grasp, lift f80; f120 red held against green's right side, not stacked. Scene text matches full frame."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_603_threequarter",
+  "result": "pass",
+  "note": "Lift visible; f120 red held at green's back-right top edge, not stacked on it."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_815_threequarter",
+  "result": "pass",
+  "note": "Grasp f40-f80, lift f100; f120 red held at green's top right edge, offset, ends at green."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_0_agentview",
+  "result": "uncertain",
+  "note": "Grasp and lift fine; f120 red held over green with no visible gap (looks touching); 'just above' not decidable."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_348_agentview",
+  "result": "uncertain",
+  "note": "Red held over green top at f120, no visible gap; cannot tell gap from contact."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_614_agentview",
+  "result": "uncertain",
+  "note": "Grasp/lift fine; f120 red held directly on green's top, no gap visible; 'just above' not decidable."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_0_threequarter",
+  "result": "uncertain",
+  "note": "f120 red held over green's back-right top edge; gap versus contact not resolvable."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_348_threequarter",
+  "result": "uncertain",
+  "note": "f120 red held tilted, lower corner at green's top; gap not resolvable."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_614_threequarter",
+  "result": "uncertain",
+  "note": "f120 red held between fingers on green's top, no gap visible."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "Grasp f40, lifted f100; f120 red held down on green's top, touching."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_292_agentview",
+  "result": "pass",
+  "note": "Grasp f40, lift f80; f120 red held by finger, bottom on green's top face, touching."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_616_agentview",
+  "result": "pass",
+  "note": "Grasp f40, lift f80; f120 red held down on green's top face, touching."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "Red lifted f80; f120 held down on green's top, touching."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_285_threequarter",
+  "result": "pass",
+  "note": "Grasp f40, lift f80; f120 red held at finger, bottom on green's top, touching."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_616_threequarter",
+  "result": "pass",
+  "note": "Lift f80; f120 red held (tilted) down on green's top, touching."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_39_agentview",
+  "result": "uncertain",
+  "note": "f120 red on green but finger pads still against red; release (gripper not touching) not visible."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_230_agentview",
+  "result": "uncertain",
+  "note": "f120 red on green, fingers still on both sides of red; release not visible."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_432_agentview",
+  "result": "uncertain",
+  "note": "f120 red on green, slightly tilted, finger still against it; release not visible."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_39_threequarter",
+  "result": "uncertain",
+  "note": "Red hidden behind gripper fingers at f100/f120; resting and release not visible."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_230_threequarter",
+  "result": "uncertain",
+  "note": "f120 red tilted on green with finger at its side; release and resting still not visible."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_432_threequarter",
+  "result": "uncertain",
+  "note": "Red hidden behind gripper fingers at f100/f120; resting and release not visible."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_185_agentview",
+  "result": "pass",
+  "note": "Green pushed a few cm by f80; f120 red held down on green's top, touching."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_261_agentview",
+  "result": "uncertain",
+  "note": "Endpoint fine (red held on green, touching), but green net shift only ~0.5 cm f0->f80; 'moves a little' barely visible."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_782_agentview",
+  "result": "pass",
+  "note": "Green shifts ~1.5-2 cm while red is grasped; f120 red held resting on green, touching."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_185_threequarter",
+  "result": "pass",
+  "note": "Green shifts visibly by f80; f120 red mostly behind finger, its lower edge on green's top."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_261_threequarter",
+  "result": "uncertain",
+  "note": "f120 red held on green, touching; green barely moves in this view (same place f0 vs f120)."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_782_threequarter",
+  "result": "pass",
+  "note": "Green shifts slightly by f80; f120 red held on green's top, touching."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_220_agentview",
+  "result": "uncertain",
+  "note": "Green pushed and tilted f100->f120 (moves a little ok); red at green's top edge, no visible gap."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_220_threequarter",
+  "result": "uncertain",
+  "note": "Green pushed ~3 cm, tilted; red at green's top-left corner; gap or contact not resolvable."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_701_agentview",
+  "result": "uncertain",
+  "note": "Green pushed and tilted at f120; red sits at its top edge, no visible gap."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_701_threequarter",
+  "result": "uncertain",
+  "note": "Green pushed and tilted at f120; red hidden behind finger; 'just above' not visible."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_727_agentview",
+  "result": "uncertain",
+  "note": "Grasp, lift, f120 red held on green (touching) all fine; 'still at first' not sampled (no frame between 0 and 1.67 s)."
+ },
+ {
+  "id": "mimicgen_stack_d0_demo_727_threequarter",
+  "result": "uncertain",
+  "note": "Lowered onto green, touching, fine; arm already moved by f40, first 0.5 s not sampled."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_333_agentview",
+  "result": "fail",
+  "note": "Green slides ok, but f120 red ends beside green's top-left corner, not on it: 'lowers it onto' false."
+ },
+ {
+  "id": "mimicgen_stack_d1_demo_333_threequarter",
+  "result": "fail",
+  "note": "Green slides; f120 red hangs left of green with no overlap, only at its corner: 'onto' false."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_300_agentview",
+  "result": "uncertain",
+  "note": "Red on green at f0, blue grasped and lifted; f120 blue sits on red with no visible gap."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_395_agentview",
+  "result": "uncertain",
+  "note": "Red on green f0, grasp/lift fine; f120 blue appears touching red top, gap not visible."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_504_agentview",
+  "result": "uncertain",
+  "note": "Red on green f0, grasp/lift fine; f120 blue appears touching red top, gap not visible."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_300_threequarter",
+  "result": "uncertain",
+  "note": "Red hidden by gripper at f0 (on green from f80); f120 blue on red, no visible gap."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_395_threequarter",
+  "result": "uncertain",
+  "note": "Red on green f0; f120 blue held at red's top, no visible gap."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_504_threequarter",
+  "result": "uncertain",
+  "note": "Red on green f0; f120 blue held at red's top, no visible gap."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "Red on green f0; blue grasped, lifted; f120 blue held down on red, touching."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_241_agentview",
+  "result": "pass",
+  "note": "Red on green f0; blue grasped, lifted; f120 blue held on red, touching."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_526_agentview",
+  "result": "pass",
+  "note": "Red on green f0; blue grasped, lifted f80; f120 blue held on red, touching."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "Red on green f0; blue lifted f80; f120 blue held on red, touching."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_241_threequarter",
+  "result": "pass",
+  "note": "Red on green f0; blue lifted; f120 blue held on red, touching."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_526_threequarter",
+  "result": "pass",
+  "note": "Red on green f0; blue lifted f80; f120 blue mostly behind finger, its lower edge on red."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_197_agentview",
+  "result": "pass",
+  "note": "Red on green f0; blue lowered onto red, touching; red tilts and shifts ~1.5 cm at f120."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_197_threequarter",
+  "result": "uncertain",
+  "note": "Blue lowered onto red fine; red cube's shift not visible in this view (same edges f0, f100, f120)."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_899_agentview",
+  "result": "pass",
+  "note": "Stack hidden by arm f0-f40, red on green from f80; red tilts f80->f120; blue on red, touching."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_899_threequarter",
+  "result": "pass",
+  "note": "Red on green f0, shifts ~1.5 cm by f80; f120 blue rests partly on red's edge, touching."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_219_agentview",
+  "result": "pass",
+  "note": "Red on green f0; blue grasped, lifted; f120 blue still between fingers, on red, touching."
+ },
+ {
+  "id": "mimicgen_stack_three_d0_demo_219_threequarter",
+  "result": "pass",
+  "note": "Red on green f0; f120 blue held by gripper, bottom on red's top, touching."
+ }
+]

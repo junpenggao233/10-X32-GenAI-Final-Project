@@ -1,0 +1,94 @@
+{
+ "_comment": "threequarter camera per scene family (libero_cameras.threequarter; side -1 = eye on the -y side, +1 = mirrored), chosen by the ray-cast occlusion test and checked in test frames (inspect/families/*.png). Study families: +y side, higher eye (a desk lamp stands on the -y side), agentview fovy 34 deg (at 45 deg the 832x480 view shows dark parts of the desk mesh at the bottom corners).",
+ "KITCHEN_SCENE1": {
+  "side": -1
+ },
+ "KITCHEN_SCENE2": {
+  "side": -1
+ },
+ "KITCHEN_SCENE3": {
+  "side": -1
+ },
+ "KITCHEN_SCENE4": {
+  "side": -1
+ },
+ "KITCHEN_SCENE5": {
+  "side": -1
+ },
+ "KITCHEN_SCENE6": {
+  "side": -1
+ },
+ "KITCHEN_SCENE7": {
+  "side": 1
+ },
+ "KITCHEN_SCENE9": {
+  "side": 1
+ },
+ "KITCHEN_SCENE10": {
+  "side": 1
+ },
+ "LIVING_ROOM_SCENE1": {
+  "side": -1
+ },
+ "LIVING_ROOM_SCENE2": {
+  "side": 1
+ },
+ "LIVING_ROOM_SCENE3": {
+  "side": -1
+ },
+ "LIVING_ROOM_SCENE4": {
+  "side": -1
+ },
+ "LIVING_ROOM_SCENE5": {
+  "side": -1
+ },
+ "LIVING_ROOM_SCENE6": {
+  "side": -1
+ },
+ "libero_goal": {
+  "side": 1
+ },
+ "libero_object": {
+  "side": 1
+ },
+ "libero_spatial": {
+  "side": 1
+ },
+ "STUDY_SCENE1": {
+  "side": 1,
+  "fwd": 0.42,
+  "up": 0.22,
+  "offset": [
+   0.85,
+   -0.7,
+   0.7
+  ],
+  "agentview_fovy": 34
+ },
+ "STUDY_SCENE2": {
+  "side": 1,
+  "fwd": 0.42,
+  "up": 0.22,
+  "offset": [
+   0.85,
+   -0.7,
+   0.7
+  ],
+  "agentview_fovy": 34
+ },
+ "STUDY_SCENE3": {
+  "side": 1,
+  "fwd": 0.42,
+  "up": 0.22,
+  "offset": [
+   0.85,
+   -0.7,
+   0.7
+  ],
+  "agentview_fovy": 34
+ },
+ "STUDY_SCENE4": {
+  "side": -1,
+  "agentview_fovy": 34
+ }
+}

@@ -1,0 +1,192 @@
+[
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_439_agentview",
+  "result": "pass",
+  "note": "f0 hammer between fingers left of open drawer; f40 lifted over drawer; f80 lying inside, released; f100 pushing; f120 drawer closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_439_threequarter",
+  "result": "pass",
+  "note": "f0 hammer between fingers left of open drawer; f40 lifted over drawer; f80 lying inside, released; f100 pushing; f120 drawer closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_592_agentview",
+  "result": "pass",
+  "note": "f0 hammer between fingers left of open drawer; f40 lifted over drawer; f80 lying inside, released; f100 pushing; f120 drawer closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_592_threequarter",
+  "result": "pass",
+  "note": "f0 hammer between fingers left of open drawer; f40 lifted over drawer; f80 lying inside, released; f100 pushing; f120 drawer closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_702_agentview",
+  "result": "pass",
+  "note": "f0 hammer between fingers left of open drawer; f40 lifted over drawer; f80 lying inside, released; f100 pushing; f120 drawer closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_702_threequarter",
+  "result": "pass",
+  "note": "f0 hammer between fingers left of open drawer; f40 lifted over drawer; f80 lying inside, released; f100 pushing; f120 drawer closed flush."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_153_agentview",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Release, switch tilts f100->f120: true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_153_threequarter",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Release, switch tilts f100->f120: true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_197_agentview",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Release, switch tilts f100->f120: true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_197_threequarter",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Release, switch tilts f100->f120: true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_724_agentview",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already mostly on mat, only slid slightly. Release, switch tilts f100->f120: true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_724_threequarter",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already mostly on mat, only slid slightly. Release, switch tilts f100->f120: true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "f0 pot mostly on mat, gripped; pushed slightly further, released by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "f0 pot mostly on mat, gripped; pushed slightly further, released by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "f0 pot about half on mat, over its back edge; pushed further onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_22_threequarter",
+  "result": "pass",
+  "note": "f0 pot about half on mat, over its back edge; pushed further onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_66_agentview",
+  "result": "pass",
+  "note": "f0 pot about half on mat, over its back edge; pushed further onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_66_threequarter",
+  "result": "pass",
+  "note": "f0 pot about half on mat, over its back edge; pushed further onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_592_agentview",
+  "result": "pass",
+  "note": "f0 pot about half on mat, over its back edge; pushed further onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_592_threequarter",
+  "result": "pass",
+  "note": "f0 pot about half on mat, over its back edge; pushed further onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_100_agentview",
+  "result": "pass",
+  "note": "f0 pot mostly behind mat, gripped; on mat f40; released by f80; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_100_threequarter",
+  "result": "pass",
+  "note": "f0 pot mostly behind mat, gripped; on mat f40; released by f80; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_219_agentview",
+  "result": "fail",
+  "note": "'stands on a red mat' doubtful: f0 pot under half on mat (~40%), then moved about its own width. Release, switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_219_threequarter",
+  "result": "fail",
+  "note": "'stands on a red mat' doubtful: f0 pot under half on mat (~40%), then moved about its own width. Release, switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_329_agentview",
+  "result": "fail",
+  "note": "'stands on a red mat' doubtful: f0 pot under half on mat (~40%), then moved about its own width. Release, switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_329_threequarter",
+  "result": "fail",
+  "note": "'stands on a red mat' doubtful: f0 pot under half on mat (~40%), then moved about its own width. Release, switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_746_agentview",
+  "result": "fail",
+  "note": "'stands on a red mat' doubtful: f0 pot under half on mat (~40%), then moved about its own width. Release, switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_746_threequarter",
+  "result": "fail",
+  "note": "'stands on a red mat' doubtful: f0 pot under half on mat (~40%), then moved about its own width. Release, switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_44_agentview",
+  "result": "pass",
+  "note": "f0 pot fully behind mat, gripped; moved onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_44_threequarter",
+  "result": "pass",
+  "note": "f0 pot fully behind mat, gripped; moved onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_460_agentview",
+  "result": "pass",
+  "note": "f0 pot just at mat's back edge, mostly off; moved onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_460_threequarter",
+  "result": "pass",
+  "note": "f0 pot just at mat's back edge, mostly off; moved onto mat by f40; switch tilts f100->f120 (agentview)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_88_agentview",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_88_threequarter",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_439_agentview",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_439_threequarter",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_482_agentview",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_482_threequarter",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: at f0 pot already about half on mat (same start as demo 22). Switch press true."
+ }
+]

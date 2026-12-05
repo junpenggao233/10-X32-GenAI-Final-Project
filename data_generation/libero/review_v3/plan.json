@@ -1,0 +1,4195 @@
+{
+"plan": [
+{
+"key": "libero/libero_90/kitchen_scene10_close_the_top_drawer_of_the_cabinet|pad_close_complete",
+"mode": "template",
+"n_clips": 54,
+"ids": [
+"libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_5_agentview",
+"libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_8_agentview",
+"libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_13_agentview",
+"libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_5_threequarter",
+"libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_8_threequarter"
+],
+"action_text": "The robot arm is still at first, then closes the top drawer of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"close(wooden_cabinet_1_cabinet_top -> wooden_cabinet_1_top_level)[hi]"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in",
+"mode": "template",
+"n_clips": 52,
+"ids": [
+"libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_0_agentview",
+"libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_1_agentview",
+"libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_5_agentview",
+"libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_0_threequarter",
+"libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_1_threequarter"
+],
+"action_text": "The robot arm puts the bowl in the top drawer of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(akita_black_bowl_1_main -> wooden_cabinet_1_cabinet_top)"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|lower_onto",
+"mode": "template",
+"n_clips": 22,
+"ids": [
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_9_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_15_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_23_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_9_threequarter",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_15_threequarter"
+],
+"action_text": "The robot arm picks up the bowl and lowers it onto the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|lower_onto_held",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_22_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_22_threequarter"
+],
+"action_text": "The robot arm picks up the bowl and lowers it onto the plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|place_on",
+"mode": "template",
+"n_clips": 28,
+"ids": [
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_1_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_5_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_6_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_1_threequarter",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_5_threequarter"
+],
+"action_text": "The robot arm puts the bowl on the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|lower_onto",
+"mode": "template",
+"n_clips": 22,
+"ids": [
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_3_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_4_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_6_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_3_threequarter",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_4_threequarter"
+],
+"action_text": "The robot arm picks up the bowl and lowers it onto the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|place_on",
+"mode": "template",
+"n_clips": 30,
+"ids": [
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_5_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_17_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_25_agentview",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_5_threequarter",
+"libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_17_threequarter"
+],
+"action_text": "The robot arm puts the bowl on top of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto",
+"mode": "template",
+"n_clips": 22,
+"ids": [
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_0_agentview",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_2_agentview",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_3_agentview",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_0_threequarter",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_2_threequarter"
+],
+"action_text": "The robot arm picks up the bowl at the front and lowers it onto the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto_held",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_47_agentview",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_47_threequarter"
+],
+"action_text": "The robot arm picks up the bowl at the front and lowers it onto the plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto_nograsp",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_34_agentview",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_34_threequarter"
+],
+"action_text": "The robot arm lifts the bowl at the front and lowers it onto the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|place_on",
+"mode": "template",
+"n_clips": 26,
+"ids": [
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_7_agentview",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_11_agentview",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_15_agentview",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_7_threequarter",
+"libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_11_threequarter"
+],
+"action_text": "The robot arm puts the bowl at the front on the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto",
+"mode": "template",
+"n_clips": 22,
+"ids": [
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_4_agentview",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_9_agentview",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_18_agentview",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_4_threequarter",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_9_threequarter"
+],
+"action_text": "The robot arm picks up the bowl at the front and lowers it onto the bowl in the middle.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto_held",
+"mode": "clip",
+"n_clips": 4,
+"ids": [
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_34_agentview",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_34_threequarter",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_43_agentview",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_43_threequarter"
+],
+"action_text": "The robot arm picks up the bowl at the front and lowers it onto the bowl in the middle, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|place_on",
+"mode": "template",
+"n_clips": 26,
+"ids": [
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_0_agentview",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_2_agentview",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_7_agentview",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_0_threequarter",
+"libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_2_threequarter"
+],
+"action_text": "The robot arm stacks the bowl at the front on the bowl in the middle.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto",
+"mode": "clip",
+"n_clips": 4,
+"ids": [
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_5_agentview",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_5_threequarter",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_45_agentview",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_45_threequarter"
+],
+"action_text": "The robot arm picks up the middle bowl and lowers it onto the back bowl.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto_held",
+"mode": "clip",
+"n_clips": 4,
+"ids": [
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_20_agentview",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_20_threequarter",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_47_agentview",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_47_threequarter"
+],
+"action_text": "The robot arm picks up the middle bowl and lowers it onto the back bowl, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|place_on",
+"mode": "template",
+"n_clips": 44,
+"ids": [
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_3_agentview",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_4_agentview",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_6_agentview",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_3_threequarter",
+"libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_4_threequarter"
+],
+"action_text": "The robot arm stacks the middle bowl on the back bowl.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|close_complete",
+"mode": "template",
+"n_clips": 46,
+"ids": [
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_2_agentview",
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_5_agentview",
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_7_agentview",
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_2_threequarter",
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_5_threequarter"
+],
+"action_text": "The robot arm closes the bottom drawer of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"close(white_cabinet_1_cabinet_bottom -> white_cabinet_1_bottom_level)[hi]"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|closing",
+"mode": "template",
+"n_clips": 6,
+"ids": [
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_4_agentview",
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_16_agentview",
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_38_agentview",
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_4_threequarter",
+"libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_16_threequarter"
+],
+"action_text": "The robot arm pushes the bottom drawer of the cabinet almost closed.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"closing(white_cabinet_1_cabinet_bottom -> white_cabinet_1_bottom_level)[hi]"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet|in",
+"mode": "template",
+"n_clips": 50,
+"ids": [
+"libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_1_agentview",
+"libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_2_agentview",
+"libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_5_agentview",
+"libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_1_threequarter",
+"libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_2_threequarter"
+],
+"action_text": "The robot arm puts the wine bottle in the bottom drawer of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(wine_bottle_1_main -> white_cabinet_1_cabinet_bottom)"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet|in_held",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_43_agentview",
+"libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_43_threequarter"
+],
+"action_text": "The robot arm picks up the wine bottle and lowers it into the bottom drawer of the cabinet, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(wine_bottle_1_main -> white_cabinet_1_cabinet_bottom)"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|close_complete",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_31_agentview",
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_31_threequarter"
+],
+"action_text": "The robot arm closes the top drawer of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"close(white_cabinet_1_cabinet_top -> white_cabinet_1_top_level)[hi]"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_close_complete",
+"mode": "template",
+"n_clips": 36,
+"ids": [
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_2_agentview",
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_4_agentview",
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_5_agentview",
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_2_threequarter",
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_4_threequarter"
+],
+"action_text": "The robot arm is still at first, then closes the top drawer of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"close(white_cabinet_1_cabinet_top -> white_cabinet_1_top_level)[hi]"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_closing",
+"mode": "template",
+"n_clips": 12,
+"ids": [
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_3_agentview",
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_7_agentview",
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_28_agentview",
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_3_threequarter",
+"libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_7_threequarter"
+],
+"action_text": "The robot arm is still at first, then pushes the top drawer of the cabinet almost closed.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"closing(white_cabinet_1_cabinet_top -> white_cabinet_1_top_level)[hi]"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in",
+"mode": "template",
+"n_clips": 50,
+"ids": [
+"libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_0_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_3_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_4_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_0_threequarter",
+"libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_3_threequarter"
+],
+"action_text": "The robot arm puts the bowl in the top drawer of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(akita_black_bowl_1_main -> white_cabinet_1_cabinet_top)"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in_held",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_27_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_27_threequarter"
+],
+"action_text": "The robot arm picks up the bowl and lowers it into the top drawer of the cabinet, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(akita_black_bowl_1_main -> white_cabinet_1_cabinet_top)"
+]
+},
+{
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|lower_onto",
+"mode": "template",
+"n_clips": 20,
+"ids": [
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_8_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_18_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_23_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_8_threequarter",
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_18_threequarter"
+],
+"action_text": "The robot arm picks up the bowl and lowers it onto the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|lower_onto_held",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_49_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_49_threequarter"
+],
+"action_text": "The robot arm picks up the bowl and lowers it onto the plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|place_on",
+"mode": "template",
+"n_clips": 30,
+"ids": [
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_0_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_1_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_2_agentview",
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_0_threequarter",
+"libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_1_threequarter"
+],
+"action_text": "The robot arm puts the bowl on the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto",
+"mode": "template",
+"n_clips": 42,
+"ids": [
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_1_agentview",
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_2_agentview",
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_3_agentview",
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_1_threequarter",
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_2_threequarter"
+],
+"action_text": "The robot arm picks up the yellow and white mug and lowers it onto the table to the front of the white mug.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: front of the porcelain mug",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto_held",
+"mode": "template",
+"n_clips": 10,
+"ids": [
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_11_agentview",
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_15_agentview",
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_20_agentview",
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_11_threequarter",
+"libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_15_threequarter"
+],
+"action_text": "The robot arm picks up the yellow and white mug and lowers it onto the table to the front of the white mug, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: front of the porcelain mug",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto",
+"mode": "template",
+"n_clips": 20,
+"ids": [
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_0_agentview",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_2_agentview",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_7_agentview",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_0_threequarter",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_2_threequarter"
+],
+"action_text": "The robot arm picks up the white bowl and lowers it onto the table to the right of the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the plate",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto_held",
+"mode": "template",
+"n_clips": 28,
+"ids": [
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_3_agentview",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_13_agentview",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_14_agentview",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_3_threequarter",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_13_threequarter"
+],
+"action_text": "The robot arm picks up the white bowl and lowers it onto the table to the right of the plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the plate",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|place_on",
+"mode": "clip",
+"n_clips": 4,
+"ids": [
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_1_agentview",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_1_threequarter",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_5_agentview",
+"libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_5_threequarter"
+],
+"action_text": "The robot arm puts the white bowl to the right of the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the plate",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/kitchen_scene9_turn_on_the_stove|turn",
+"mode": "template",
+"n_clips": 52,
+"ids": [
+"libero_90_kitchen_scene9_turn_on_the_stove_demo_0_agentview",
+"libero_90_kitchen_scene9_turn_on_the_stove_demo_1_agentview",
+"libero_90_kitchen_scene9_turn_on_the_stove_demo_4_agentview",
+"libero_90_kitchen_scene9_turn_on_the_stove_demo_0_threequarter",
+"libero_90_kitchen_scene9_turn_on_the_stove_demo_1_threequarter"
+],
+"action_text": "The robot arm turns on the stove.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"turn(flat_stove_1_button -> flat_stove_1_button)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket|in",
+"mode": "template",
+"n_clips": 52,
+"ids": [
+"libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_1_agentview",
+"libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_2_agentview",
+"libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_4_agentview",
+"libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_1_threequarter",
+"libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_2_threequarter"
+],
+"action_text": "The robot arm picks up the alphabet soup and puts it in the basket.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(alphabet_soup_1_main -> basket_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket|in",
+"mode": "template",
+"n_clips": 52,
+"ids": [
+"libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_1_agentview",
+"libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_2_agentview",
+"libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_5_agentview",
+"libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_1_threequarter",
+"libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_2_threequarter"
+],
+"action_text": "The robot arm picks up the butter and puts it in the basket.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(butter_1_main -> basket_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket|in",
+"mode": "template",
+"n_clips": 52,
+"ids": [
+"libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_1_agentview",
+"libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_2_agentview",
+"libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_3_agentview",
+"libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_1_threequarter",
+"libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_2_threequarter"
+],
+"action_text": "The robot arm picks up the milk and puts it in the basket.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(milk_1_main -> basket_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket|in",
+"mode": "template",
+"n_clips": 50,
+"ids": [
+"libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_0_agentview",
+"libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_1_agentview",
+"libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_2_agentview",
+"libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_0_threequarter",
+"libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_1_threequarter"
+],
+"action_text": "The robot arm picks up the tomato sauce and puts it in the basket.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(tomato_sauce_1_main -> basket_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket|pad_in",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_7_agentview",
+"libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_7_threequarter"
+],
+"action_text": "The robot arm is still at first, then picks up the tomato sauce and puts it in the basket.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(tomato_sauce_1_main -> basket_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray|in",
+"mode": "template",
+"n_clips": 52,
+"ids": [
+"libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_1_agentview",
+"libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_2_agentview",
+"libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_7_agentview",
+"libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_1_threequarter",
+"libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_2_threequarter"
+],
+"action_text": "The robot arm picks up the alphabet soup and puts it in the tray.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(alphabet_soup_1_main -> wooden_tray_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray|in",
+"mode": "template",
+"n_clips": 50,
+"ids": [
+"libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_0_agentview",
+"libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_1_agentview",
+"libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_2_agentview",
+"libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_0_threequarter",
+"libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_1_threequarter"
+],
+"action_text": "The robot arm picks up the butter and puts it in the tray.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(butter_1_main -> wooden_tray_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray|pad_in",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_40_agentview",
+"libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_40_threequarter"
+],
+"action_text": "The robot arm is still at first, then picks up the butter and puts it in the tray.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(butter_1_main -> wooden_tray_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in",
+"mode": "template",
+"n_clips": 48,
+"ids": [
+"libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_2_agentview",
+"libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_3_agentview",
+"libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_4_agentview",
+"libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_2_threequarter",
+"libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_3_threequarter"
+],
+"action_text": "The robot arm picks up the tomato sauce and puts it in the tray.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(tomato_sauce_1_main -> wooden_tray_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in_held",
+"mode": "clip",
+"n_clips": 4,
+"ids": [
+"libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_25_agentview",
+"libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_25_threequarter",
+"libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_43_agentview",
+"libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_43_threequarter"
+],
+"action_text": "The robot arm picks up the tomato sauce and lowers it into the tray, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(tomato_sauce_1_main -> wooden_tray_1_main)"
+]
+},
+{
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto",
+"mode": "template",
+"n_clips": 30,
+"ids": [
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_1_agentview",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_5_agentview",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_7_agentview",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_1_threequarter",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_5_threequarter"
+],
+"action_text": "The robot arm picks up the white mug and lowers it onto the left plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto_held",
+"mode": "template",
+"n_clips": 6,
+"ids": [
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_15_agentview",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_38_agentview",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_43_agentview",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_15_threequarter",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_38_threequarter"
+],
+"action_text": "The robot arm picks up the white mug and lowers it onto the left plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|place_on",
+"mode": "template",
+"n_clips": 16,
+"ids": [
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_2_agentview",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_3_agentview",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_26_agentview",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_2_threequarter",
+"libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_3_threequarter"
+],
+"action_text": "The robot arm puts the white mug on the left plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|lower_onto",
+"mode": "template",
+"n_clips": 34,
+"ids": [
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_2_agentview",
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_4_agentview",
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_5_agentview",
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_2_threequarter",
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_4_threequarter"
+],
+"action_text": "The robot arm picks up the yellow and white mug and lowers it onto the right plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|place_on",
+"mode": "template",
+"n_clips": 18,
+"ids": [
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_1_agentview",
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_9_agentview",
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_15_agentview",
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_1_threequarter",
+"libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_9_threequarter"
+],
+"action_text": "The robot arm puts the yellow and white mug on the right plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate|lower_onto_held",
+"mode": "template",
+"n_clips": 36,
+"ids": [
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_0_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_5_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_6_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_0_threequarter",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_5_threequarter"
+],
+"action_text": "The robot arm picks up the chocolate pudding and lowers it onto the table to the left of the plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: left of the plate",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate|place_on",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_26_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_26_threequarter"
+],
+"action_text": "The robot arm puts the chocolate pudding to the left of the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: left of the plate",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|lower_onto",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_11_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_11_threequarter"
+],
+"action_text": "The robot arm picks up the chocolate pudding and lowers it onto the table to the right of the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the plate",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|lower_onto_held",
+"mode": "template",
+"n_clips": 6,
+"ids": [
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_31_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_37_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_45_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_31_threequarter",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_37_threequarter"
+],
+"action_text": "The robot arm picks up the chocolate pudding and lowers it onto the table to the right of the plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the plate",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|pad_lower_onto_held",
+"mode": "template",
+"n_clips": 22,
+"ids": [
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_6_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_7_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_13_agentview",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_6_threequarter",
+"libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_7_threequarter"
+],
+"action_text": "The robot arm is still at first, then picks up the chocolate pudding and lowers it onto the table to the right of the plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the plate",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto",
+"mode": "template",
+"n_clips": 30,
+"ids": [
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_0_agentview",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_2_agentview",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_4_agentview",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_0_threequarter",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_2_threequarter"
+],
+"action_text": "The robot arm picks up the red mug and lowers it onto the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto_held",
+"mode": "template",
+"n_clips": 18,
+"ids": [
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_8_agentview",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_13_agentview",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_22_agentview",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_8_threequarter",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_13_threequarter"
+],
+"action_text": "The robot arm picks up the red mug and lowers it onto the plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|place_on",
+"mode": "clip",
+"n_clips": 4,
+"ids": [
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_1_agentview",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_1_threequarter",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_3_agentview",
+"libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_3_threequarter"
+],
+"action_text": "The robot arm puts the red mug on the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto",
+"mode": "template",
+"n_clips": 42,
+"ids": [
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_1_agentview",
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_4_agentview",
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_6_agentview",
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_1_threequarter",
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_4_threequarter"
+],
+"action_text": "The robot arm picks up the yellow and white mug and lowers it onto the desk to the right of the caddy.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the desk caddy",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held",
+"mode": "template",
+"n_clips": 10,
+"ids": [
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_0_agentview",
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_14_agentview",
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_15_agentview",
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_0_threequarter",
+"libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_14_threequarter"
+],
+"action_text": "The robot arm picks up the yellow and white mug and lowers it onto the desk to the right of the caddy, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the desk caddy",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in",
+"mode": "template",
+"n_clips": 26,
+"ids": [
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_4_agentview",
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_20_agentview",
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_23_agentview",
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_4_threequarter",
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_20_threequarter"
+],
+"action_text": "The robot arm picks up the book and places it in the left compartment of the caddy.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(black_book_1_main -> desk_caddy_1_main)"
+]
+},
+{
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in_held",
+"mode": "template",
+"n_clips": 26,
+"ids": [
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_1_agentview",
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_7_agentview",
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_8_agentview",
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_1_threequarter",
+"libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_7_threequarter"
+],
+"action_text": "The robot arm picks up the book and lowers it into the left compartment of the caddy, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(black_book_1_main -> desk_caddy_1_main)"
+]
+},
+{
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto",
+"mode": "template",
+"n_clips": 34,
+"ids": [
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_2_agentview",
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_7_agentview",
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_10_agentview",
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_2_threequarter",
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_7_threequarter"
+],
+"action_text": "The robot arm picks up the red mug and lowers it onto the desk to the right of the caddy.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the desk caddy",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held",
+"mode": "template",
+"n_clips": 18,
+"ids": [
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_1_agentview",
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_3_agentview",
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_4_agentview",
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_1_threequarter",
+"libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_3_threequarter"
+],
+"action_text": "The robot arm picks up the red mug and lowers it onto the desk to the right of the caddy, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the desk caddy",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto",
+"mode": "template",
+"n_clips": 36,
+"ids": [
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_0_agentview",
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_8_agentview",
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_9_agentview",
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_0_threequarter",
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_8_threequarter"
+],
+"action_text": "The robot arm picks up the white mug and lowers it onto the desk to the right of the caddy.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the desk caddy",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held",
+"mode": "clip",
+"n_clips": 4,
+"ids": [
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_16_agentview",
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_16_threequarter",
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_44_agentview",
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_44_threequarter"
+],
+"action_text": "The robot arm picks up the white mug and lowers it onto the desk to the right of the caddy, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the desk caddy",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|place_on",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_19_agentview",
+"libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_19_threequarter"
+],
+"action_text": "The robot arm picks up the white mug and places it to the right of the caddy.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction: right of the desk caddy",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in",
+"mode": "template",
+"n_clips": 8,
+"ids": [
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_34_agentview",
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_41_agentview",
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_45_agentview",
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_34_threequarter",
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_41_threequarter"
+],
+"action_text": "The robot arm picks up the book on the right and places it under the cabinet shelf.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(yellow_book_1_main -> wooden_two_layer_shelf_1_main)"
+]
+},
+{
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in_held",
+"mode": "template",
+"n_clips": 28,
+"ids": [
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_0_agentview",
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_1_agentview",
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_4_agentview",
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_0_threequarter",
+"libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_1_threequarter"
+],
+"action_text": "The robot arm picks up the book on the right and lowers it under the cabinet shelf, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(yellow_book_1_main -> wooden_two_layer_shelf_1_main)"
+]
+},
+{
+"key": "libero/libero_goal/open_the_middle_drawer_of_the_cabinet|open_complete",
+"mode": "template",
+"n_clips": 52,
+"ids": [
+"libero_goal_open_the_middle_drawer_of_the_cabinet_demo_3_agentview",
+"libero_goal_open_the_middle_drawer_of_the_cabinet_demo_6_agentview",
+"libero_goal_open_the_middle_drawer_of_the_cabinet_demo_8_agentview",
+"libero_goal_open_the_middle_drawer_of_the_cabinet_demo_3_threequarter",
+"libero_goal_open_the_middle_drawer_of_the_cabinet_demo_6_threequarter"
+],
+"action_text": "The robot arm opens the middle drawer of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"open(wooden_cabinet_1_cabinet_middle -> wooden_cabinet_1_middle_level)[lo]"
+]
+},
+{
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|lower_onto",
+"mode": "template",
+"n_clips": 12,
+"ids": [
+"libero_goal_put_the_bowl_on_the_stove_demo_0_agentview",
+"libero_goal_put_the_bowl_on_the_stove_demo_22_agentview",
+"libero_goal_put_the_bowl_on_the_stove_demo_27_agentview",
+"libero_goal_put_the_bowl_on_the_stove_demo_0_threequarter",
+"libero_goal_put_the_bowl_on_the_stove_demo_22_threequarter"
+],
+"action_text": "The robot arm picks up the bowl and lowers it onto the stove.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|place_on",
+"mode": "template",
+"n_clips": 40,
+"ids": [
+"libero_goal_put_the_bowl_on_the_stove_demo_1_agentview",
+"libero_goal_put_the_bowl_on_the_stove_demo_2_agentview",
+"libero_goal_put_the_bowl_on_the_stove_demo_3_agentview",
+"libero_goal_put_the_bowl_on_the_stove_demo_1_threequarter",
+"libero_goal_put_the_bowl_on_the_stove_demo_2_threequarter"
+],
+"action_text": "The robot arm puts the bowl on the stove.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_goal/put_the_cream_cheese_in_the_bowl|place_on",
+"mode": "template",
+"n_clips": 52,
+"ids": [
+"libero_goal_put_the_cream_cheese_in_the_bowl_demo_0_agentview",
+"libero_goal_put_the_cream_cheese_in_the_bowl_demo_1_agentview",
+"libero_goal_put_the_cream_cheese_in_the_bowl_demo_2_agentview",
+"libero_goal_put_the_cream_cheese_in_the_bowl_demo_0_threequarter",
+"libero_goal_put_the_cream_cheese_in_the_bowl_demo_1_threequarter"
+],
+"action_text": "The robot arm puts the cream cheese in the bowl.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|lower_onto",
+"mode": "template",
+"n_clips": 44,
+"ids": [
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_0_agentview",
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_7_agentview",
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_8_agentview",
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_0_threequarter",
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_7_threequarter"
+],
+"action_text": "The robot arm picks up the wine bottle and lowers it onto the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|lower_onto_held",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_10_agentview",
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_10_threequarter"
+],
+"action_text": "The robot arm picks up the wine bottle and lowers it onto the cabinet, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|place_on",
+"mode": "template",
+"n_clips": 6,
+"ids": [
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_4_agentview",
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_5_agentview",
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_11_agentview",
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_4_threequarter",
+"libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_5_threequarter"
+],
+"action_text": "The robot arm puts the wine bottle on top of the cabinet.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket|in",
+"mode": "template",
+"n_clips": 42,
+"ids": [
+"libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_0_agentview",
+"libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_1_agentview",
+"libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_3_agentview",
+"libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_0_threequarter",
+"libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_1_threequarter"
+],
+"action_text": "The robot arm picks up the orange juice and places it in the basket.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(orange_juice_1_main -> basket_1_main)"
+]
+},
+{
+"key": "libero/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket|in_held",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_19_agentview",
+"libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_19_threequarter"
+],
+"action_text": "The robot arm picks up the orange juice and lowers it into the basket, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(orange_juice_1_main -> basket_1_main)"
+]
+},
+{
+"key": "libero/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket|in",
+"mode": "template",
+"n_clips": 52,
+"ids": [
+"libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_1_agentview",
+"libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_3_agentview",
+"libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_5_agentview",
+"libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_1_threequarter",
+"libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_3_threequarter"
+],
+"action_text": "The robot arm picks up the salad dressing and places it in the basket.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": [
+"in(salad_dressing_1_main -> basket_1_main)"
+]
+},
+{
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|lower_onto",
+"mode": "template",
+"n_clips": 32,
+"ids": [
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_3_agentview",
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_4_agentview",
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_6_agentview",
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_3_threequarter",
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_4_threequarter"
+],
+"action_text": "The robot arm picks up the bowl from the center of the table and lowers it onto the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|place_on",
+"mode": "template",
+"n_clips": 20,
+"ids": [
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_0_agentview",
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_5_agentview",
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_8_agentview",
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_0_threequarter",
+"libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_5_threequarter"
+],
+"action_text": "The robot arm picks up the bowl from the center of the table and places it on the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|lower_onto",
+"mode": "template",
+"n_clips": 30,
+"ids": [
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_6_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_9_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_13_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_6_threequarter",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_9_threequarter"
+],
+"action_text": "The robot arm picks up the bowl next to the cookie box and lowers it onto the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"scene_layout",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|place_on",
+"mode": "template",
+"n_clips": 22,
+"ids": [
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_3_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_4_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_7_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_3_threequarter",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_4_threequarter"
+],
+"action_text": "The robot arm picks up the bowl next to the cookie box and places it on the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"scene_layout",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|lower_onto",
+"mode": "template",
+"n_clips": 22,
+"ids": [
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_1_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_11_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_15_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_1_threequarter",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_11_threequarter"
+],
+"action_text": "The robot arm picks up the bowl next to the ramekin and lowers it onto the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"scene_layout",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|lower_onto_held",
+"mode": "clip",
+"n_clips": 2,
+"ids": [
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_19_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_19_threequarter"
+],
+"action_text": "The robot arm picks up the bowl next to the ramekin and lowers it onto the plate, still holding it.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"scene_layout",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|place_on",
+"mode": "template",
+"n_clips": 28,
+"ids": [
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_7_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_9_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_10_agentview",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_7_threequarter",
+"libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_9_threequarter"
+],
+"action_text": "The robot arm picks up the bowl next to the ramekin and places it on the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"scene_layout",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|lower_onto",
+"mode": "template",
+"n_clips": 14,
+"ids": [
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_7_agentview",
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_24_agentview",
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_30_agentview",
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_7_threequarter",
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_24_threequarter"
+],
+"action_text": "The robot arm picks up the bowl on the wooden cabinet and lowers it onto the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+},
+{
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|place_on",
+"mode": "template",
+"n_clips": 24,
+"ids": [
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_8_agentview",
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_12_agentview",
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_18_agentview",
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_8_threequarter",
+"libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_12_threequarter"
+],
+"action_text": "The robot arm picks up the bowl on the wooden cabinet and places it on the plate.",
+"unmeasured": [
+"appearance",
+"camera_view",
+"direction",
+"stand",
+"vertical"
+],
+"review_claims": []
+}
+],
+"rows": [
+{
+"row": 0,
+"image": 0,
+"id": "libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_5_agentview",
+"key": "libero/libero_90/kitchen_scene10_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 1,
+"image": 0,
+"id": "libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_8_agentview",
+"key": "libero/libero_90/kitchen_scene10_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 2,
+"image": 0,
+"id": "libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_13_agentview",
+"key": "libero/libero_90/kitchen_scene10_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 3,
+"image": 0,
+"id": "libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_5_threequarter",
+"key": "libero/libero_90/kitchen_scene10_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 4,
+"image": 0,
+"id": "libero_90_kitchen_scene10_close_the_top_drawer_of_the_cabinet_demo_8_threequarter",
+"key": "libero/libero_90/kitchen_scene10_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 5,
+"image": 0,
+"id": "libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_0_agentview",
+"key": "libero/libero_90/kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 6,
+"image": 0,
+"id": "libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_1_agentview",
+"key": "libero/libero_90/kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 7,
+"image": 0,
+"id": "libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_5_agentview",
+"key": "libero/libero_90/kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 8,
+"image": 1,
+"id": "libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_0_threequarter",
+"key": "libero/libero_90/kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 9,
+"image": 1,
+"id": "libero_90_kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_1_threequarter",
+"key": "libero/libero_90/kitchen_scene10_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 10,
+"image": 1,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_9_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 11,
+"image": 1,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_15_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 12,
+"image": 1,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_23_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 13,
+"image": 1,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_9_threequarter",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 14,
+"image": 1,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_15_threequarter",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 15,
+"image": 1,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_22_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|lower_onto_held"
+},
+{
+"row": 16,
+"image": 2,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_22_threequarter",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|lower_onto_held"
+},
+{
+"row": 17,
+"image": 2,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_1_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 18,
+"image": 2,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_5_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 19,
+"image": 2,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_6_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 20,
+"image": 2,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_1_threequarter",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 21,
+"image": 2,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_the_plate_demo_5_threequarter",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 22,
+"image": 2,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_3_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 23,
+"image": 2,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_4_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 24,
+"image": 3,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_6_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 25,
+"image": 3,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_3_threequarter",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 26,
+"image": 3,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_4_threequarter",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 27,
+"image": 3,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_5_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 28,
+"image": 3,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_17_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 29,
+"image": 3,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_25_agentview",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 30,
+"image": 3,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_5_threequarter",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 31,
+"image": 3,
+"id": "libero_90_kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet_demo_17_threequarter",
+"key": "libero/libero_90/kitchen_scene1_put_the_black_bowl_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 32,
+"image": 4,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_0_agentview",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto"
+},
+{
+"row": 33,
+"image": 4,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_2_agentview",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto"
+},
+{
+"row": 34,
+"image": 4,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_3_agentview",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto"
+},
+{
+"row": 35,
+"image": 4,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_0_threequarter",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto"
+},
+{
+"row": 36,
+"image": 4,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_2_threequarter",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto"
+},
+{
+"row": 37,
+"image": 4,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_47_agentview",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto_held"
+},
+{
+"row": 38,
+"image": 4,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_47_threequarter",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto_held"
+},
+{
+"row": 39,
+"image": 4,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_34_agentview",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto_nograsp"
+},
+{
+"row": 40,
+"image": 5,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_34_threequarter",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|lower_onto_nograsp"
+},
+{
+"row": 41,
+"image": 5,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_7_agentview",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|place_on"
+},
+{
+"row": 42,
+"image": 5,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_11_agentview",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|place_on"
+},
+{
+"row": 43,
+"image": 5,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_15_agentview",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|place_on"
+},
+{
+"row": 44,
+"image": 5,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_7_threequarter",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|place_on"
+},
+{
+"row": 45,
+"image": 5,
+"id": "libero_90_kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate_demo_11_threequarter",
+"key": "libero/libero_90/kitchen_scene2_put_the_black_bowl_at_the_front_on_the_plate|place_on"
+},
+{
+"row": 46,
+"image": 5,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_4_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto"
+},
+{
+"row": 47,
+"image": 5,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_9_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto"
+},
+{
+"row": 48,
+"image": 6,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_18_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto"
+},
+{
+"row": 49,
+"image": 6,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_4_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto"
+},
+{
+"row": 50,
+"image": 6,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_9_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto"
+},
+{
+"row": 51,
+"image": 6,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_34_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto_held"
+},
+{
+"row": 52,
+"image": 6,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_34_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto_held"
+},
+{
+"row": 53,
+"image": 6,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_43_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto_held"
+},
+{
+"row": 54,
+"image": 6,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_43_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|lower_onto_held"
+},
+{
+"row": 55,
+"image": 6,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_0_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|place_on"
+},
+{
+"row": 56,
+"image": 7,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_2_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|place_on"
+},
+{
+"row": 57,
+"image": 7,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_7_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|place_on"
+},
+{
+"row": 58,
+"image": 7,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_0_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|place_on"
+},
+{
+"row": 59,
+"image": 7,
+"id": "libero_90_kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle_demo_2_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_black_bowl_at_the_front_on_the_black_bowl_in_the_middle|place_on"
+},
+{
+"row": 60,
+"image": 7,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_5_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto"
+},
+{
+"row": 61,
+"image": 7,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_5_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto"
+},
+{
+"row": 62,
+"image": 7,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_45_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto"
+},
+{
+"row": 63,
+"image": 7,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_45_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto"
+},
+{
+"row": 64,
+"image": 8,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_20_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto_held"
+},
+{
+"row": 65,
+"image": 8,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_20_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto_held"
+},
+{
+"row": 66,
+"image": 8,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_47_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto_held"
+},
+{
+"row": 67,
+"image": 8,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_47_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|lower_onto_held"
+},
+{
+"row": 68,
+"image": 8,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_3_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|place_on"
+},
+{
+"row": 69,
+"image": 8,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_4_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|place_on"
+},
+{
+"row": 70,
+"image": 8,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_6_agentview",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|place_on"
+},
+{
+"row": 71,
+"image": 8,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_3_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|place_on"
+},
+{
+"row": 72,
+"image": 9,
+"id": "libero_90_kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl_demo_4_threequarter",
+"key": "libero/libero_90/kitchen_scene2_stack_the_middle_black_bowl_on_the_back_black_bowl|place_on"
+},
+{
+"row": 73,
+"image": 9,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_2_agentview",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|close_complete"
+},
+{
+"row": 74,
+"image": 9,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_5_agentview",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|close_complete"
+},
+{
+"row": 75,
+"image": 9,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_7_agentview",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|close_complete"
+},
+{
+"row": 76,
+"image": 9,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_2_threequarter",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|close_complete"
+},
+{
+"row": 77,
+"image": 9,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_5_threequarter",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|close_complete"
+},
+{
+"row": 78,
+"image": 9,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_4_agentview",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|closing"
+},
+{
+"row": 79,
+"image": 9,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_16_agentview",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|closing"
+},
+{
+"row": 80,
+"image": 10,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_38_agentview",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|closing"
+},
+{
+"row": 81,
+"image": 10,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_4_threequarter",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|closing"
+},
+{
+"row": 82,
+"image": 10,
+"id": "libero_90_kitchen_scene4_close_the_bottom_drawer_of_the_cabinet_demo_16_threequarter",
+"key": "libero/libero_90/kitchen_scene4_close_the_bottom_drawer_of_the_cabinet|closing"
+},
+{
+"row": 83,
+"image": 10,
+"id": "libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_1_agentview",
+"key": "libero/libero_90/kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet|in"
+},
+{
+"row": 84,
+"image": 10,
+"id": "libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_2_agentview",
+"key": "libero/libero_90/kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet|in"
+},
+{
+"row": 85,
+"image": 10,
+"id": "libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_5_agentview",
+"key": "libero/libero_90/kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet|in"
+},
+{
+"row": 86,
+"image": 10,
+"id": "libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_1_threequarter",
+"key": "libero/libero_90/kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet|in"
+},
+{
+"row": 87,
+"image": 10,
+"id": "libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_2_threequarter",
+"key": "libero/libero_90/kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet|in"
+},
+{
+"row": 88,
+"image": 11,
+"id": "libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_43_agentview",
+"key": "libero/libero_90/kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet|in_held"
+},
+{
+"row": 89,
+"image": 11,
+"id": "libero_90_kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet_demo_43_threequarter",
+"key": "libero/libero_90/kitchen_scene4_put_the_wine_bottle_in_the_bottom_drawer_of_the_cabinet|in_held"
+},
+{
+"row": 90,
+"image": 11,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_31_agentview",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|close_complete"
+},
+{
+"row": 91,
+"image": 11,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_31_threequarter",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|close_complete"
+},
+{
+"row": 92,
+"image": 11,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_2_agentview",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 93,
+"image": 11,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_4_agentview",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 94,
+"image": 11,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_5_agentview",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 95,
+"image": 11,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_2_threequarter",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 96,
+"image": 12,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_4_threequarter",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_close_complete"
+},
+{
+"row": 97,
+"image": 12,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_3_agentview",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_closing"
+},
+{
+"row": 98,
+"image": 12,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_7_agentview",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_closing"
+},
+{
+"row": 99,
+"image": 12,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_28_agentview",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_closing"
+},
+{
+"row": 100,
+"image": 12,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_3_threequarter",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_closing"
+},
+{
+"row": 101,
+"image": 12,
+"id": "libero_90_kitchen_scene5_close_the_top_drawer_of_the_cabinet_demo_7_threequarter",
+"key": "libero/libero_90/kitchen_scene5_close_the_top_drawer_of_the_cabinet|pad_closing"
+},
+{
+"row": 102,
+"image": 12,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_0_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 103,
+"image": 12,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_3_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 104,
+"image": 13,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_4_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 105,
+"image": 13,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_0_threequarter",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 106,
+"image": 13,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_3_threequarter",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in"
+},
+{
+"row": 107,
+"image": 13,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_27_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in_held"
+},
+{
+"row": 108,
+"image": 13,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet_demo_27_threequarter",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_in_the_top_drawer_of_the_cabinet|in_held"
+},
+{
+"row": 109,
+"image": 13,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_8_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 110,
+"image": 13,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_18_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 111,
+"image": 13,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_23_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 112,
+"image": 14,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_8_threequarter",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 113,
+"image": 14,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_18_threequarter",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|lower_onto"
+},
+{
+"row": 114,
+"image": 14,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_49_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|lower_onto_held"
+},
+{
+"row": 115,
+"image": 14,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_49_threequarter",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|lower_onto_held"
+},
+{
+"row": 116,
+"image": 14,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_0_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 117,
+"image": 14,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_1_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 118,
+"image": 14,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_2_agentview",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 119,
+"image": 14,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_0_threequarter",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 120,
+"image": 15,
+"id": "libero_90_kitchen_scene5_put_the_black_bowl_on_the_plate_demo_1_threequarter",
+"key": "libero/libero_90/kitchen_scene5_put_the_black_bowl_on_the_plate|place_on"
+},
+{
+"row": 121,
+"image": 15,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_1_agentview",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto"
+},
+{
+"row": 122,
+"image": 15,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_2_agentview",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto"
+},
+{
+"row": 123,
+"image": 15,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_3_agentview",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto"
+},
+{
+"row": 124,
+"image": 15,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_1_threequarter",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto"
+},
+{
+"row": 125,
+"image": 15,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_2_threequarter",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto"
+},
+{
+"row": 126,
+"image": 15,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_11_agentview",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto_held"
+},
+{
+"row": 127,
+"image": 15,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_15_agentview",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto_held"
+},
+{
+"row": 128,
+"image": 16,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_20_agentview",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto_held"
+},
+{
+"row": 129,
+"image": 16,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_11_threequarter",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto_held"
+},
+{
+"row": 130,
+"image": 16,
+"id": "libero_90_kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug_demo_15_threequarter",
+"key": "libero/libero_90/kitchen_scene6_put_the_yellow_and_white_mug_to_the_front_of_the_white_mug|lower_onto_held"
+},
+{
+"row": 131,
+"image": 16,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_0_agentview",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto"
+},
+{
+"row": 132,
+"image": 16,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_2_agentview",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto"
+},
+{
+"row": 133,
+"image": 16,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_7_agentview",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto"
+},
+{
+"row": 134,
+"image": 16,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_0_threequarter",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto"
+},
+{
+"row": 135,
+"image": 16,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_2_threequarter",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto"
+},
+{
+"row": 136,
+"image": 17,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_3_agentview",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 137,
+"image": 17,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_13_agentview",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 138,
+"image": 17,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_14_agentview",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 139,
+"image": 17,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_3_threequarter",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 140,
+"image": 17,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_13_threequarter",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 141,
+"image": 17,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_1_agentview",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|place_on"
+},
+{
+"row": 142,
+"image": 17,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_1_threequarter",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|place_on"
+},
+{
+"row": 143,
+"image": 17,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_5_agentview",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|place_on"
+},
+{
+"row": 144,
+"image": 18,
+"id": "libero_90_kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate_demo_5_threequarter",
+"key": "libero/libero_90/kitchen_scene7_put_the_white_bowl_to_the_right_of_the_plate|place_on"
+},
+{
+"row": 145,
+"image": 18,
+"id": "libero_90_kitchen_scene9_turn_on_the_stove_demo_0_agentview",
+"key": "libero/libero_90/kitchen_scene9_turn_on_the_stove|turn"
+},
+{
+"row": 146,
+"image": 18,
+"id": "libero_90_kitchen_scene9_turn_on_the_stove_demo_1_agentview",
+"key": "libero/libero_90/kitchen_scene9_turn_on_the_stove|turn"
+},
+{
+"row": 147,
+"image": 18,
+"id": "libero_90_kitchen_scene9_turn_on_the_stove_demo_4_agentview",
+"key": "libero/libero_90/kitchen_scene9_turn_on_the_stove|turn"
+},
+{
+"row": 148,
+"image": 18,
+"id": "libero_90_kitchen_scene9_turn_on_the_stove_demo_0_threequarter",
+"key": "libero/libero_90/kitchen_scene9_turn_on_the_stove|turn"
+},
+{
+"row": 149,
+"image": 18,
+"id": "libero_90_kitchen_scene9_turn_on_the_stove_demo_1_threequarter",
+"key": "libero/libero_90/kitchen_scene9_turn_on_the_stove|turn"
+},
+{
+"row": 150,
+"image": 18,
+"id": "libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_1_agentview",
+"key": "libero/libero_90/living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket|in"
+},
+{
+"row": 151,
+"image": 18,
+"id": "libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket|in"
+},
+{
+"row": 152,
+"image": 19,
+"id": "libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_4_agentview",
+"key": "libero/libero_90/living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket|in"
+},
+{
+"row": 153,
+"image": 19,
+"id": "libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_1_threequarter",
+"key": "libero/libero_90/living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket|in"
+},
+{
+"row": 154,
+"image": 19,
+"id": "libero_90_living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo_2_threequarter",
+"key": "libero/libero_90/living_room_scene1_pick_up_the_alphabet_soup_and_put_it_in_the_basket|in"
+},
+{
+"row": 155,
+"image": 19,
+"id": "libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_1_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket|in"
+},
+{
+"row": 156,
+"image": 19,
+"id": "libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket|in"
+},
+{
+"row": 157,
+"image": 19,
+"id": "libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_5_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket|in"
+},
+{
+"row": 158,
+"image": 19,
+"id": "libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_1_threequarter",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket|in"
+},
+{
+"row": 159,
+"image": 19,
+"id": "libero_90_living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket_demo_2_threequarter",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_butter_and_put_it_in_the_basket|in"
+},
+{
+"row": 160,
+"image": 20,
+"id": "libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_1_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket|in"
+},
+{
+"row": 161,
+"image": 20,
+"id": "libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket|in"
+},
+{
+"row": 162,
+"image": 20,
+"id": "libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_3_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket|in"
+},
+{
+"row": 163,
+"image": 20,
+"id": "libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_1_threequarter",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket|in"
+},
+{
+"row": 164,
+"image": 20,
+"id": "libero_90_living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket_demo_2_threequarter",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_milk_and_put_it_in_the_basket|in"
+},
+{
+"row": 165,
+"image": 20,
+"id": "libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_0_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket|in"
+},
+{
+"row": 166,
+"image": 20,
+"id": "libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_1_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket|in"
+},
+{
+"row": 167,
+"image": 20,
+"id": "libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket|in"
+},
+{
+"row": 168,
+"image": 21,
+"id": "libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_0_threequarter",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket|in"
+},
+{
+"row": 169,
+"image": 21,
+"id": "libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_1_threequarter",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket|in"
+},
+{
+"row": 170,
+"image": 21,
+"id": "libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_7_agentview",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket|pad_in"
+},
+{
+"row": 171,
+"image": 21,
+"id": "libero_90_living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo_7_threequarter",
+"key": "libero/libero_90/living_room_scene2_pick_up_the_tomato_sauce_and_put_it_in_the_basket|pad_in"
+},
+{
+"row": 172,
+"image": 21,
+"id": "libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_1_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray|in"
+},
+{
+"row": 173,
+"image": 21,
+"id": "libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray|in"
+},
+{
+"row": 174,
+"image": 21,
+"id": "libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_7_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray|in"
+},
+{
+"row": 175,
+"image": 21,
+"id": "libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_1_threequarter",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray|in"
+},
+{
+"row": 176,
+"image": 22,
+"id": "libero_90_living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray_demo_2_threequarter",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_alphabet_soup_and_put_it_in_the_tray|in"
+},
+{
+"row": 177,
+"image": 22,
+"id": "libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_0_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray|in"
+},
+{
+"row": 178,
+"image": 22,
+"id": "libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_1_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray|in"
+},
+{
+"row": 179,
+"image": 22,
+"id": "libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray|in"
+},
+{
+"row": 180,
+"image": 22,
+"id": "libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_0_threequarter",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray|in"
+},
+{
+"row": 181,
+"image": 22,
+"id": "libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_1_threequarter",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray|in"
+},
+{
+"row": 182,
+"image": 22,
+"id": "libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_40_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray|pad_in"
+},
+{
+"row": 183,
+"image": 22,
+"id": "libero_90_living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray_demo_40_threequarter",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_butter_and_put_it_in_the_tray|pad_in"
+},
+{
+"row": 184,
+"image": 23,
+"id": "libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in"
+},
+{
+"row": 185,
+"image": 23,
+"id": "libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_3_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in"
+},
+{
+"row": 186,
+"image": 23,
+"id": "libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_4_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in"
+},
+{
+"row": 187,
+"image": 23,
+"id": "libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_2_threequarter",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in"
+},
+{
+"row": 188,
+"image": 23,
+"id": "libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_3_threequarter",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in"
+},
+{
+"row": 189,
+"image": 23,
+"id": "libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_25_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in_held"
+},
+{
+"row": 190,
+"image": 23,
+"id": "libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_25_threequarter",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in_held"
+},
+{
+"row": 191,
+"image": 23,
+"id": "libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_43_agentview",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in_held"
+},
+{
+"row": 192,
+"image": 24,
+"id": "libero_90_living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray_demo_43_threequarter",
+"key": "libero/libero_90/living_room_scene3_pick_up_the_tomato_sauce_and_put_it_in_the_tray|in_held"
+},
+{
+"row": 193,
+"image": 24,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_1_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto"
+},
+{
+"row": 194,
+"image": 24,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_5_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto"
+},
+{
+"row": 195,
+"image": 24,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_7_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto"
+},
+{
+"row": 196,
+"image": 24,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_1_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto"
+},
+{
+"row": 197,
+"image": 24,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_5_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto"
+},
+{
+"row": 198,
+"image": 24,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_15_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto_held"
+},
+{
+"row": 199,
+"image": 24,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_38_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto_held"
+},
+{
+"row": 200,
+"image": 25,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_43_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto_held"
+},
+{
+"row": 201,
+"image": 25,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_15_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto_held"
+},
+{
+"row": 202,
+"image": 25,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_38_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|lower_onto_held"
+},
+{
+"row": 203,
+"image": 25,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|place_on"
+},
+{
+"row": 204,
+"image": 25,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_3_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|place_on"
+},
+{
+"row": 205,
+"image": 25,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_26_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|place_on"
+},
+{
+"row": 206,
+"image": 25,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_2_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|place_on"
+},
+{
+"row": 207,
+"image": 25,
+"id": "libero_90_living_room_scene5_put_the_white_mug_on_the_left_plate_demo_3_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_white_mug_on_the_left_plate|place_on"
+},
+{
+"row": 208,
+"image": 26,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|lower_onto"
+},
+{
+"row": 209,
+"image": 26,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_4_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|lower_onto"
+},
+{
+"row": 210,
+"image": 26,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_5_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|lower_onto"
+},
+{
+"row": 211,
+"image": 26,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_2_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|lower_onto"
+},
+{
+"row": 212,
+"image": 26,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_4_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|lower_onto"
+},
+{
+"row": 213,
+"image": 26,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_1_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|place_on"
+},
+{
+"row": 214,
+"image": 26,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_9_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|place_on"
+},
+{
+"row": 215,
+"image": 26,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_15_agentview",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|place_on"
+},
+{
+"row": 216,
+"image": 27,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_1_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|place_on"
+},
+{
+"row": 217,
+"image": 27,
+"id": "libero_90_living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate_demo_9_threequarter",
+"key": "libero/libero_90/living_room_scene5_put_the_yellow_and_white_mug_on_the_right_plate|place_on"
+},
+{
+"row": 218,
+"image": 27,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_0_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate|lower_onto_held"
+},
+{
+"row": 219,
+"image": 27,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_5_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate|lower_onto_held"
+},
+{
+"row": 220,
+"image": 27,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_6_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate|lower_onto_held"
+},
+{
+"row": 221,
+"image": 27,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_0_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate|lower_onto_held"
+},
+{
+"row": 222,
+"image": 27,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_5_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate|lower_onto_held"
+},
+{
+"row": 223,
+"image": 27,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_26_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate|place_on"
+},
+{
+"row": 224,
+"image": 28,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate_demo_26_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_left_of_the_plate|place_on"
+},
+{
+"row": 225,
+"image": 28,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_11_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|lower_onto"
+},
+{
+"row": 226,
+"image": 28,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_11_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|lower_onto"
+},
+{
+"row": 227,
+"image": 28,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_31_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 228,
+"image": 28,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_37_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 229,
+"image": 28,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_45_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 230,
+"image": 28,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_31_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 231,
+"image": 28,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_37_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|lower_onto_held"
+},
+{
+"row": 232,
+"image": 29,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_6_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|pad_lower_onto_held"
+},
+{
+"row": 233,
+"image": 29,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_7_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|pad_lower_onto_held"
+},
+{
+"row": 234,
+"image": 29,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_13_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|pad_lower_onto_held"
+},
+{
+"row": 235,
+"image": 29,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_6_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|pad_lower_onto_held"
+},
+{
+"row": 236,
+"image": 29,
+"id": "libero_90_living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate_demo_7_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_chocolate_pudding_to_the_right_of_the_plate|pad_lower_onto_held"
+},
+{
+"row": 237,
+"image": 29,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_0_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto"
+},
+{
+"row": 238,
+"image": 29,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_2_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto"
+},
+{
+"row": 239,
+"image": 29,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_4_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto"
+},
+{
+"row": 240,
+"image": 30,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_0_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto"
+},
+{
+"row": 241,
+"image": 30,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_2_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto"
+},
+{
+"row": 242,
+"image": 30,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_8_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto_held"
+},
+{
+"row": 243,
+"image": 30,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_13_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto_held"
+},
+{
+"row": 244,
+"image": 30,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_22_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto_held"
+},
+{
+"row": 245,
+"image": 30,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_8_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto_held"
+},
+{
+"row": 246,
+"image": 30,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_13_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|lower_onto_held"
+},
+{
+"row": 247,
+"image": 30,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_1_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|place_on"
+},
+{
+"row": 248,
+"image": 31,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_1_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|place_on"
+},
+{
+"row": 249,
+"image": 31,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_3_agentview",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|place_on"
+},
+{
+"row": 250,
+"image": 31,
+"id": "libero_90_living_room_scene6_put_the_red_mug_on_the_plate_demo_3_threequarter",
+"key": "libero/libero_90/living_room_scene6_put_the_red_mug_on_the_plate|place_on"
+},
+{
+"row": 251,
+"image": 31,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_1_agentview",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 252,
+"image": 31,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_4_agentview",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 253,
+"image": 31,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_6_agentview",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 254,
+"image": 31,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_1_threequarter",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 255,
+"image": 31,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_4_threequarter",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 256,
+"image": 32,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_0_agentview",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 257,
+"image": 32,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_14_agentview",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 258,
+"image": 32,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_15_agentview",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 259,
+"image": 32,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_0_threequarter",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 260,
+"image": 32,
+"id": "libero_90_study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy_demo_14_threequarter",
+"key": "libero/libero_90/study_scene1_pick_up_the_yellow_and_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 261,
+"image": 32,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_4_agentview",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in"
+},
+{
+"row": 262,
+"image": 32,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_20_agentview",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in"
+},
+{
+"row": 263,
+"image": 32,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_23_agentview",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in"
+},
+{
+"row": 264,
+"image": 33,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_4_threequarter",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in"
+},
+{
+"row": 265,
+"image": 33,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_20_threequarter",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in"
+},
+{
+"row": 266,
+"image": 33,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_1_agentview",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in_held"
+},
+{
+"row": 267,
+"image": 33,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_7_agentview",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in_held"
+},
+{
+"row": 268,
+"image": 33,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_8_agentview",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in_held"
+},
+{
+"row": 269,
+"image": 33,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_1_threequarter",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in_held"
+},
+{
+"row": 270,
+"image": 33,
+"id": "libero_90_study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy_demo_7_threequarter",
+"key": "libero/libero_90/study_scene2_pick_up_the_book_and_place_it_in_the_left_compartment_of_the_caddy|in_held"
+},
+{
+"row": 271,
+"image": 33,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_2_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 272,
+"image": 34,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_7_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 273,
+"image": 34,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_10_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 274,
+"image": 34,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_2_threequarter",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 275,
+"image": 34,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_7_threequarter",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 276,
+"image": 34,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_1_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 277,
+"image": 34,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_3_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 278,
+"image": 34,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_4_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 279,
+"image": 34,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_1_threequarter",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 280,
+"image": 35,
+"id": "libero_90_study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy_demo_3_threequarter",
+"key": "libero/libero_90/study_scene3_pick_up_the_red_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 281,
+"image": 35,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_0_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 282,
+"image": 35,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_8_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 283,
+"image": 35,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_9_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 284,
+"image": 35,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_0_threequarter",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 285,
+"image": 35,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_8_threequarter",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto"
+},
+{
+"row": 286,
+"image": 35,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_16_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 287,
+"image": 35,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_16_threequarter",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 288,
+"image": 36,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_44_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 289,
+"image": 36,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_44_threequarter",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|lower_onto_held"
+},
+{
+"row": 290,
+"image": 36,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_19_agentview",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|place_on"
+},
+{
+"row": 291,
+"image": 36,
+"id": "libero_90_study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy_demo_19_threequarter",
+"key": "libero/libero_90/study_scene3_pick_up_the_white_mug_and_place_it_to_the_right_of_the_caddy|place_on"
+},
+{
+"row": 292,
+"image": 36,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_34_agentview",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in"
+},
+{
+"row": 293,
+"image": 36,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_41_agentview",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in"
+},
+{
+"row": 294,
+"image": 36,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_45_agentview",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in"
+},
+{
+"row": 295,
+"image": 36,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_34_threequarter",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in"
+},
+{
+"row": 296,
+"image": 37,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_41_threequarter",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in"
+},
+{
+"row": 297,
+"image": 37,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_0_agentview",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in_held"
+},
+{
+"row": 298,
+"image": 37,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_1_agentview",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in_held"
+},
+{
+"row": 299,
+"image": 37,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_4_agentview",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in_held"
+},
+{
+"row": 300,
+"image": 37,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_0_threequarter",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in_held"
+},
+{
+"row": 301,
+"image": 37,
+"id": "libero_90_study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf_demo_1_threequarter",
+"key": "libero/libero_90/study_scene4_pick_up_the_book_on_the_right_and_place_it_under_the_cabinet_shelf|in_held"
+},
+{
+"row": 302,
+"image": 37,
+"id": "libero_goal_open_the_middle_drawer_of_the_cabinet_demo_3_agentview",
+"key": "libero/libero_goal/open_the_middle_drawer_of_the_cabinet|open_complete"
+},
+{
+"row": 303,
+"image": 37,
+"id": "libero_goal_open_the_middle_drawer_of_the_cabinet_demo_6_agentview",
+"key": "libero/libero_goal/open_the_middle_drawer_of_the_cabinet|open_complete"
+},
+{
+"row": 304,
+"image": 38,
+"id": "libero_goal_open_the_middle_drawer_of_the_cabinet_demo_8_agentview",
+"key": "libero/libero_goal/open_the_middle_drawer_of_the_cabinet|open_complete"
+},
+{
+"row": 305,
+"image": 38,
+"id": "libero_goal_open_the_middle_drawer_of_the_cabinet_demo_3_threequarter",
+"key": "libero/libero_goal/open_the_middle_drawer_of_the_cabinet|open_complete"
+},
+{
+"row": 306,
+"image": 38,
+"id": "libero_goal_open_the_middle_drawer_of_the_cabinet_demo_6_threequarter",
+"key": "libero/libero_goal/open_the_middle_drawer_of_the_cabinet|open_complete"
+},
+{
+"row": 307,
+"image": 38,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_0_agentview",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|lower_onto"
+},
+{
+"row": 308,
+"image": 38,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_22_agentview",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|lower_onto"
+},
+{
+"row": 309,
+"image": 38,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_27_agentview",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|lower_onto"
+},
+{
+"row": 310,
+"image": 38,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_0_threequarter",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|lower_onto"
+},
+{
+"row": 311,
+"image": 38,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_22_threequarter",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|lower_onto"
+},
+{
+"row": 312,
+"image": 39,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_1_agentview",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|place_on"
+},
+{
+"row": 313,
+"image": 39,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_2_agentview",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|place_on"
+},
+{
+"row": 314,
+"image": 39,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_3_agentview",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|place_on"
+},
+{
+"row": 315,
+"image": 39,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_1_threequarter",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|place_on"
+},
+{
+"row": 316,
+"image": 39,
+"id": "libero_goal_put_the_bowl_on_the_stove_demo_2_threequarter",
+"key": "libero/libero_goal/put_the_bowl_on_the_stove|place_on"
+},
+{
+"row": 317,
+"image": 39,
+"id": "libero_goal_put_the_cream_cheese_in_the_bowl_demo_0_agentview",
+"key": "libero/libero_goal/put_the_cream_cheese_in_the_bowl|place_on"
+},
+{
+"row": 318,
+"image": 39,
+"id": "libero_goal_put_the_cream_cheese_in_the_bowl_demo_1_agentview",
+"key": "libero/libero_goal/put_the_cream_cheese_in_the_bowl|place_on"
+},
+{
+"row": 319,
+"image": 39,
+"id": "libero_goal_put_the_cream_cheese_in_the_bowl_demo_2_agentview",
+"key": "libero/libero_goal/put_the_cream_cheese_in_the_bowl|place_on"
+},
+{
+"row": 320,
+"image": 40,
+"id": "libero_goal_put_the_cream_cheese_in_the_bowl_demo_0_threequarter",
+"key": "libero/libero_goal/put_the_cream_cheese_in_the_bowl|place_on"
+},
+{
+"row": 321,
+"image": 40,
+"id": "libero_goal_put_the_cream_cheese_in_the_bowl_demo_1_threequarter",
+"key": "libero/libero_goal/put_the_cream_cheese_in_the_bowl|place_on"
+},
+{
+"row": 322,
+"image": 40,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_0_agentview",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 323,
+"image": 40,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_7_agentview",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 324,
+"image": 40,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_8_agentview",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 325,
+"image": 40,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_0_threequarter",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 326,
+"image": 40,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_7_threequarter",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|lower_onto"
+},
+{
+"row": 327,
+"image": 40,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_10_agentview",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|lower_onto_held"
+},
+{
+"row": 328,
+"image": 41,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_10_threequarter",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|lower_onto_held"
+},
+{
+"row": 329,
+"image": 41,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_4_agentview",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 330,
+"image": 41,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_5_agentview",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 331,
+"image": 41,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_11_agentview",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 332,
+"image": 41,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_4_threequarter",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 333,
+"image": 41,
+"id": "libero_goal_put_the_wine_bottle_on_top_of_the_cabinet_demo_5_threequarter",
+"key": "libero/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet|place_on"
+},
+{
+"row": 334,
+"image": 41,
+"id": "libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_0_agentview",
+"key": "libero/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket|in"
+},
+{
+"row": 335,
+"image": 41,
+"id": "libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_1_agentview",
+"key": "libero/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket|in"
+},
+{
+"row": 336,
+"image": 42,
+"id": "libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_3_agentview",
+"key": "libero/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket|in"
+},
+{
+"row": 337,
+"image": 42,
+"id": "libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_0_threequarter",
+"key": "libero/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket|in"
+},
+{
+"row": 338,
+"image": 42,
+"id": "libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_1_threequarter",
+"key": "libero/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket|in"
+},
+{
+"row": 339,
+"image": 42,
+"id": "libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_19_agentview",
+"key": "libero/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket|in_held"
+},
+{
+"row": 340,
+"image": 42,
+"id": "libero_object_pick_up_the_orange_juice_and_place_it_in_the_basket_demo_19_threequarter",
+"key": "libero/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket|in_held"
+},
+{
+"row": 341,
+"image": 42,
+"id": "libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_1_agentview",
+"key": "libero/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket|in"
+},
+{
+"row": 342,
+"image": 42,
+"id": "libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_3_agentview",
+"key": "libero/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket|in"
+},
+{
+"row": 343,
+"image": 42,
+"id": "libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_5_agentview",
+"key": "libero/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket|in"
+},
+{
+"row": 344,
+"image": 43,
+"id": "libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_1_threequarter",
+"key": "libero/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket|in"
+},
+{
+"row": 345,
+"image": 43,
+"id": "libero_object_pick_up_the_salad_dressing_and_place_it_in_the_basket_demo_3_threequarter",
+"key": "libero/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket|in"
+},
+{
+"row": 346,
+"image": 43,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_3_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 347,
+"image": 43,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_4_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 348,
+"image": 43,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_6_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 349,
+"image": 43,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_3_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 350,
+"image": 43,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_4_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 351,
+"image": 43,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_0_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 352,
+"image": 44,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_5_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 353,
+"image": 44,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_8_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 354,
+"image": 44,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_0_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 355,
+"image": 44,
+"id": "libero_spatial_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo_5_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 356,
+"image": 44,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_6_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 357,
+"image": 44,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_9_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 358,
+"image": 44,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_13_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 359,
+"image": 44,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_6_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 360,
+"image": 45,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_9_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 361,
+"image": 45,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_3_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 362,
+"image": 45,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_4_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 363,
+"image": 45,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_7_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 364,
+"image": 45,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_3_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 365,
+"image": 45,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo_4_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 366,
+"image": 45,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_1_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 367,
+"image": 45,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_11_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 368,
+"image": 46,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_15_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 369,
+"image": 46,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_1_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 370,
+"image": 46,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_11_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 371,
+"image": 46,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_19_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|lower_onto_held"
+},
+{
+"row": 372,
+"image": 46,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_19_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|lower_onto_held"
+},
+{
+"row": 373,
+"image": 46,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_7_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 374,
+"image": 46,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_9_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 375,
+"image": 46,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_10_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 376,
+"image": 47,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_7_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 377,
+"image": 47,
+"id": "libero_spatial_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo_9_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 378,
+"image": 47,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_7_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 379,
+"image": 47,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_24_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 380,
+"image": 47,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_30_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 381,
+"image": 47,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_7_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 382,
+"image": 47,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_24_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|lower_onto"
+},
+{
+"row": 383,
+"image": 47,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_8_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 384,
+"image": 48,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_12_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 385,
+"image": 48,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_18_agentview",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 386,
+"image": 48,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_8_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|place_on"
+},
+{
+"row": 387,
+"image": 48,
+"id": "libero_spatial_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo_12_threequarter",
+"key": "libero/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate|place_on"
+}
+]
+}

@@ -1,0 +1,312 @@
+[
+ {
+  "id": "mimicgen_coffee_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod held beside holder at f0, carried in, released; lid open early, flat closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_175_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod held beside holder at f0, carried in, released; lid open early, flat closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_702_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod held beside holder at f0, carried in, released; lid open early, flat closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "Scene OK (black stand, front-right camera). Pod held right of holder at f0, lowered in, released; lid flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_175_threequarter",
+  "result": "pass",
+  "note": "Scene OK (black stand, front-right camera). Pod held right of holder at f0, lowered in, released; lid flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_702_threequarter",
+  "result": "pass",
+  "note": "Scene OK (black stand, front-right camera). Pod held right of holder at f0, lowered in, released; lid flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_88_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod at holder rim at f0, lowered in, released; lid swings down, flat closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_504_agentview",
+  "result": "fail",
+  "note": "Lid at f120 not flat closed: rests slightly raised on pod, pod top visible under lid edge (like 'almost closed' clips). Other steps true."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_789_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod at holder rim at f0, lowered in, released; lid swings down, flat closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_88_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod just above holder at f0, lowered in, released; lid swings down, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_504_threequarter",
+  "result": "fail",
+  "note": "Lid at f120 slightly tilted, resting on pod (agentview of same demo confirms); 'closes over the holder' false. Pod steps true."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_789_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod just above holder at f0, lowered in, released; lid swings down, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_219_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod at holder rim at f0, lowered in, released; lid pushed down, at f120 tilted on pod top (almost closed)."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_417_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod at holder rim at f0, lowered in, released; lid pushed down, at f120 tilted on pod top (almost closed)."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_570_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod at holder rim at f0, lowered in, released; lid pushed down, at f120 tilted on pod top (almost closed)."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_219_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod at holder rim at f0, lowered in, released; lid pushed down, at f120 tilted on pod top (almost closed)."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_417_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod at holder rim at f0, lowered in, released; lid pushed down, at f120 tilted on pod top (almost closed)."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_570_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod at holder rim at f0, lowered in, released; lid pushed down, at f120 tilted on pod top (almost closed)."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_12_agentview",
+  "result": "uncertain",
+  "note": "Pod at f0 beside holder's right side (~3/4 holder width off centre), looks like 'near' clip demo_0; no threequarter row. Lid flat closed."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_329_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod just above holder at f0, lowered in, released; lid pushed down, flat closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_592_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod at rim at f0, lowered in, released; gripper pushes lid at f100, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_22_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod at/just above holder at f0, lowered in, released; lid pushed down, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_351_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod at/just above holder at f0, lowered in, released; lid pushed down, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_614_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod at/just above holder at f0, lowered in, released; lid pushed down, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_855_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod at rim at f0, lowered in, released; lid swings down, tilted on pod top at f120 (almost closed)."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_855_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod at rim at f0, lowered in, released; lid swings down, tilted on pod top at f120 (almost closed)."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_307_agentview",
+  "result": "pass",
+  "note": "Scene OK. Pod held beside holder at f0, carried in, released; lid pushed down, tilted on pod at f120."
+ },
+ {
+  "id": "mimicgen_coffee_d0_demo_307_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Pod held well beside holder at f0, carried in, released; lid pushed down, tilted on pod at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_153_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod near holder (threequarter shows beside), carried in, released; lid flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_329_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod near holder (threequarter shows beside), carried in, released; lid flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_658_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod near holder (threequarter shows beside), carried in, released; lid flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_153_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod held beside holder at f0, carried in, released; lid closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_329_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod held beside holder at f0, carried in, released; lid closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_658_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod held beside holder at f0, carried in, released; lid closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod at holder rim at f0, lowered in, released; lid pushed down, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_351_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod at holder rim at f0, lowered in, released; lid pushed down, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_592_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod at holder rim at f0, lowered in, released; lid pushed down, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod just above holder at f0, lowered in, released; lid closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_351_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod just above holder at f0, lowered in, released; lid closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_592_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod just above holder at f0, lowered in, released; lid closed over holder at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_789_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod at rim at f0, lowered in, released; lid swings down, flat closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_789_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod just above holder at f0, lowered in, released; lid closed at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_263_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod beside holder at f0 (threequarter confirms), carried in, released; lid down, closed on rim at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_263_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open. Pod held beside holder at f0, carried in, released; lid closed at f120 (faint 1-px line at rim)."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod at rim at f0, lowered in, released; lid pushed down, tilted on pod at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_22_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod at/above rim at f0, lowered in, released; lid tilted on pod top at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_110_agentview",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod at rim at f0, lowered in, released; lid pushed down, tilted on pod at f120."
+ },
+ {
+  "id": "mimicgen_coffee_preparation_d0_demo_110_threequarter",
+  "result": "pass",
+  "note": "Mug on base, drawer open throughout. Pod at/above rim at f0, lowered in, released; lid tilted on pod top at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "Scene OK. Needle held next to tripod ring at f0, moved through ring; end sticks out past ring, still gripped at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_153_agentview",
+  "result": "pass",
+  "note": "Scene OK. Needle held next to tripod ring at f0, moved through ring; end sticks out past ring, still gripped at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_548_agentview",
+  "result": "pass",
+  "note": "Scene OK. Needle held next to tripod ring at f0, moved through ring; end sticks out past ring, still gripped at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_22_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Needle held next to tripod at f0, end pushed through top ring; still gripped at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_110_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Needle held next to tripod at f0, end pushed through top ring; still gripped at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_548_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Needle held next to tripod at f0, end pushed through top ring; still gripped at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "Scene OK. Needle handle gripped above table at f0 (shaft hidden; threequarter shows it), carried to tripod, through ring, still held."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_351_agentview",
+  "result": "pass",
+  "note": "Scene OK. Needle handle gripped above table at f0 (shaft hidden; threequarter shows it), carried to tripod, through ring, still held."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_724_agentview",
+  "result": "pass",
+  "note": "Scene OK. Needle handle gripped above table at f0 (shaft hidden; threequarter shows it), carried to tripod, through ring, still held."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Needle gripped above table at f0, carried to tripod, end through top ring, still held at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_351_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Needle gripped above table at f0, carried to tripod, end through top ring, still held at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_724_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Needle gripped above table at f0, carried to tripod, end through top ring, still held at f120."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_219_agentview",
+  "result": "pass",
+  "note": "Scene OK. Needle next to ring at f0, pushed through, still held at f120; tripod visibly rotates/shifts during insertion."
+ },
+ {
+  "id": "mimicgen_threading_d0_demo_219_threequarter",
+  "result": "pass",
+  "note": "Scene OK. Needle next to ring at f0, pushed through, still held at f120; tripod seat rotates slightly then settles."
+ }
+]

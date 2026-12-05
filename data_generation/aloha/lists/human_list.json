@@ -1,0 +1,1132 @@
+[
+ {
+  "episode": 0,
+  "events": {
+   "t_right_open": 1.3,
+   "t_grasp": 3.86,
+   "t_left_open": 4.9,
+   "t_handover": 5.94,
+   "t_release": 6.34,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.59,
+  "left_state_at_end": 0.852,
+  "right_tool_rise_m": 0.263,
+  "right_tool_back_m": 0.094,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 1,
+  "events": {
+   "t_right_open": 1.42,
+   "t_grasp": 2.86,
+   "t_left_open": 3.96,
+   "t_handover": 5.9,
+   "t_release": 6.46,
+   "window_start_s": 2.36,
+   "window_end_s": 7.36,
+   "window_ok": true
+  },
+  "window": [
+   2.36,
+   7.36
+  ],
+  "right_state_after_grasp": 0.581,
+  "left_state_at_end": 0.569,
+  "right_tool_rise_m": 0.276,
+  "right_tool_back_m": 0.113,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 2,
+  "events": {
+   "t_right_open": 1.34,
+   "t_grasp": 2.5,
+   "t_left_open": 4.16,
+   "t_handover": 5.56,
+   "t_release": 6.18,
+   "window_start_s": 2.0,
+   "window_end_s": 7.0,
+   "window_ok": true
+  },
+  "window": [
+   2.0,
+   7.0
+  ],
+  "right_state_after_grasp": 0.585,
+  "left_state_at_end": 0.745,
+  "right_tool_rise_m": 0.282,
+  "right_tool_back_m": 0.034,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 3,
+  "events": {
+   "t_right_open": 1.42,
+   "t_grasp": 3.52,
+   "t_left_open": 4.6,
+   "t_handover": 5.8,
+   "t_release": 6.28,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.602,
+  "left_state_at_end": 0.801,
+  "right_tool_rise_m": 0.271,
+  "right_tool_back_m": 0.139,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 4,
+  "events": {
+   "t_right_open": 1.64,
+   "t_grasp": 4.18,
+   "t_left_open": 5.24,
+   "t_handover": 6.72,
+   "t_release": 7.26,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.596,
+  "left_state_at_end": 0.574,
+  "right_tool_rise_m": 0.31,
+  "right_tool_back_m": 0.043,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 5,
+  "events": {
+   "t_right_open": 1.34,
+   "t_grasp": 3.76,
+   "t_left_open": 5.02,
+   "t_handover": 7.16,
+   "t_release": 7.66,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": false
+  },
+  "status": "fail: window"
+ },
+ {
+  "episode": 6,
+  "events": {
+   "t_right_open": 1.28,
+   "t_grasp": 2.4,
+   "t_left_open": 3.62,
+   "t_handover": 5.08,
+   "t_release": 5.6,
+   "window_start_s": 1.9,
+   "window_end_s": 6.9,
+   "window_ok": true
+  },
+  "window": [
+   1.9,
+   6.9
+  ],
+  "right_state_after_grasp": 0.581,
+  "left_state_at_end": 0.565,
+  "right_tool_rise_m": 0.266,
+  "right_tool_back_m": 0.117,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 7,
+  "events": {
+   "t_right_open": 1.28,
+   "t_grasp": 2.26,
+   "t_left_open": 3.62,
+   "t_handover": 4.92,
+   "t_release": 5.54,
+   "window_start_s": 1.76,
+   "window_end_s": 6.76,
+   "window_ok": true
+  },
+  "window": [
+   1.76,
+   6.76
+  ],
+  "right_state_after_grasp": 0.563,
+  "left_state_at_end": 0.762,
+  "right_tool_rise_m": 0.271,
+  "right_tool_back_m": 0.111,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 8,
+  "events": {
+   "t_right_open": 1.34,
+   "t_grasp": 2.82,
+   "t_left_open": 4.18,
+   "t_handover": 5.52,
+   "t_release": 6.04,
+   "window_start_s": 2.32,
+   "window_end_s": 7.32,
+   "window_ok": true
+  },
+  "window": [
+   2.32,
+   7.32
+  ],
+  "right_state_after_grasp": 0.567,
+  "left_state_at_end": 0.57,
+  "right_tool_rise_m": 0.3,
+  "right_tool_back_m": 0.113,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 9,
+  "events": {
+   "t_right_open": 1.52,
+   "t_grasp": 2.84,
+   "t_left_open": 4.02,
+   "t_handover": 5.12,
+   "t_release": 5.76,
+   "window_start_s": 2.34,
+   "window_end_s": 7.34,
+   "window_ok": true
+  },
+  "window": [
+   2.34,
+   7.34
+  ],
+  "right_state_after_grasp": 0.577,
+  "left_state_at_end": 0.799,
+  "right_tool_rise_m": 0.276,
+  "right_tool_back_m": 0.113,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 10,
+  "events": {
+   "t_right_open": 1.4,
+   "t_grasp": 2.56,
+   "t_left_open": 3.86,
+   "t_handover": 5.58,
+   "t_release": 6.2,
+   "window_start_s": 2.06,
+   "window_end_s": 7.06,
+   "window_ok": true
+  },
+  "window": [
+   2.06,
+   7.06
+  ],
+  "right_state_after_grasp": 0.564,
+  "left_state_at_end": 0.786,
+  "right_tool_rise_m": 0.275,
+  "right_tool_back_m": 0.054,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 11,
+  "events": {
+   "t_right_open": 1.3,
+   "t_grasp": 2.64,
+   "t_left_open": 4.16,
+   "t_handover": 6.2,
+   "t_release": 7.08,
+   "window_start_s": 2.14,
+   "window_end_s": 7.14,
+   "window_ok": false
+  },
+  "status": "fail: window"
+ },
+ {
+  "episode": 12,
+  "events": {
+   "t_right_open": 1.36,
+   "t_grasp": 3.2,
+   "t_left_open": 4.38,
+   "t_handover": 5.92,
+   "t_release": 6.52,
+   "window_start_s": 2.7,
+   "window_end_s": 7.7,
+   "window_ok": true
+  },
+  "window": [
+   2.7,
+   7.7
+  ],
+  "right_state_after_grasp": 0.59,
+  "left_state_at_end": 0.579,
+  "right_tool_rise_m": 0.288,
+  "right_tool_back_m": 0.141,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 13,
+  "events": {
+   "t_right_open": 1.52,
+   "t_grasp": 4.22,
+   "t_left_open": 5.54,
+   "t_handover": 6.56,
+   "t_release": 7.04,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.561,
+  "left_state_at_end": 0.798,
+  "right_tool_rise_m": 0.27,
+  "right_tool_back_m": 0.072,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 14,
+  "events": {
+   "t_right_open": 1.28,
+   "t_grasp": 3.64,
+   "t_left_open": 4.92,
+   "t_handover": 6.4,
+   "t_release": 7.08,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.561,
+  "left_state_at_end": 0.83,
+  "right_tool_rise_m": 0.264,
+  "right_tool_back_m": 0.095,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 15,
+  "events": {
+   "t_right_open": 1.2,
+   "t_grasp": 2.82,
+   "t_left_open": 4.26,
+   "t_handover": 6.08,
+   "t_release": 6.8,
+   "window_start_s": 2.32,
+   "window_end_s": 7.32,
+   "window_ok": true
+  },
+  "window": [
+   2.32,
+   7.32
+  ],
+  "right_state_after_grasp": 0.568,
+  "left_state_at_end": 0.687,
+  "right_tool_rise_m": 0.29,
+  "right_tool_back_m": 0.051,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 16,
+  "events": {
+   "t_right_open": 1.3,
+   "t_grasp": 3.78,
+   "t_left_open": 4.92,
+   "t_handover": 6.24,
+   "t_release": 6.26,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.565,
+  "left_state_at_end": 0.775,
+  "right_tool_rise_m": 0.266,
+  "right_tool_back_m": 0.098,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 17,
+  "events": {
+   "t_right_open": 1.22,
+   "t_grasp": 4.04,
+   "t_left_open": 5.24,
+   "t_handover": 6.88,
+   "t_release": 7.32,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.581,
+  "left_state_at_end": 0.577,
+  "right_tool_rise_m": 0.262,
+  "right_tool_back_m": 0.053,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 18,
+  "events": {
+   "t_right_open": 1.38,
+   "t_grasp": 3.78,
+   "t_left_open": 5.16,
+   "t_handover": 6.28,
+   "t_release": 6.8,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.588,
+  "left_state_at_end": 0.796,
+  "right_tool_rise_m": 0.279,
+  "right_tool_back_m": 0.127,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 19,
+  "events": {
+   "t_right_open": 1.12,
+   "t_grasp": 2.5,
+   "t_left_open": 3.74,
+   "t_handover": 4.68,
+   "t_release": 5.24,
+   "window_start_s": 2.0,
+   "window_end_s": 7.0,
+   "window_ok": true
+  },
+  "window": [
+   2.0,
+   7.0
+  ],
+  "right_state_after_grasp": 0.57,
+  "left_state_at_end": 0.598,
+  "right_tool_rise_m": 0.266,
+  "right_tool_back_m": 0.07,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 20,
+  "events": {
+   "t_right_open": 1.36,
+   "t_grasp": 3.48,
+   "t_left_open": 4.8,
+   "t_handover": 6.0,
+   "t_release": 6.1,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.582,
+  "left_state_at_end": 0.8,
+  "right_tool_rise_m": 0.283,
+  "right_tool_back_m": 0.071,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 21,
+  "events": {
+   "t_right_open": 1.1,
+   "t_grasp": 2.18,
+   "t_left_open": 2.96,
+   "t_handover": 4.34,
+   "t_release": 4.82,
+   "window_start_s": 1.68,
+   "window_end_s": 6.68,
+   "window_ok": true
+  },
+  "window": [
+   1.68,
+   6.68
+  ],
+  "right_state_after_grasp": 0.557,
+  "left_state_at_end": 0.783,
+  "right_tool_rise_m": 0.254,
+  "right_tool_back_m": 0.082,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 22,
+  "events": {
+   "t_right_open": 1.6,
+   "t_grasp": 5.08,
+   "t_left_open": 6.28,
+   "t_handover": 7.5,
+   "t_release": 7.94,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": false
+  },
+  "status": "fail: window"
+ },
+ {
+  "episode": 23,
+  "events": {
+   "t_right_open": 1.36,
+   "t_grasp": 2.58,
+   "t_left_open": 3.88,
+   "t_handover": 5.16,
+   "t_release": 5.68,
+   "window_start_s": 2.08,
+   "window_end_s": 7.08,
+   "window_ok": true
+  },
+  "window": [
+   2.08,
+   7.08
+  ],
+  "right_state_after_grasp": 0.578,
+  "left_state_at_end": 0.84,
+  "right_tool_rise_m": 0.281,
+  "right_tool_back_m": 0.087,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 24,
+  "events": {
+   "t_right_open": 1.58,
+   "t_grasp": 2.84,
+   "t_left_open": 4.68,
+   "t_handover": 5.78,
+   "t_release": 6.48,
+   "window_start_s": 2.34,
+   "window_end_s": 7.34,
+   "window_ok": true
+  },
+  "window": [
+   2.34,
+   7.34
+  ],
+  "right_state_after_grasp": 0.571,
+  "left_state_at_end": 0.598,
+  "right_tool_rise_m": 0.282,
+  "right_tool_back_m": 0.093,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 25,
+  "events": {
+   "t_right_open": 1.42,
+   "t_grasp": 3.44,
+   "t_left_open": 4.98,
+   "t_handover": 6.18,
+   "t_release": 6.74,
+   "window_start_s": 2.94,
+   "window_end_s": 7.94,
+   "window_ok": true
+  },
+  "window": [
+   2.94,
+   7.94
+  ],
+  "right_state_after_grasp": 0.572,
+  "left_state_at_end": 0.791,
+  "right_tool_rise_m": 0.278,
+  "right_tool_back_m": 0.076,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 26,
+  "events": {
+   "t_right_open": 1.86,
+   "t_grasp": 3.18,
+   "t_left_open": 4.66,
+   "t_handover": 6.06,
+   "t_release": 6.58,
+   "window_start_s": 2.68,
+   "window_end_s": 7.68,
+   "window_ok": true
+  },
+  "window": [
+   2.68,
+   7.68
+  ],
+  "right_state_after_grasp": 0.565,
+  "left_state_at_end": 0.772,
+  "right_tool_rise_m": 0.275,
+  "right_tool_back_m": 0.101,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 27,
+  "events": {
+   "t_right_open": 1.7,
+   "t_grasp": 3.4,
+   "t_left_open": 4.76,
+   "t_handover": 5.76,
+   "t_release": 6.18,
+   "window_start_s": 2.9,
+   "window_end_s": 7.9,
+   "window_ok": true
+  },
+  "window": [
+   2.9,
+   7.9
+  ],
+  "right_state_after_grasp": 0.564,
+  "left_state_at_end": 0.568,
+  "right_tool_rise_m": 0.275,
+  "right_tool_back_m": 0.111,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 28,
+  "events": {
+   "t_right_open": 1.5,
+   "t_grasp": 3.28,
+   "t_left_open": 4.72,
+   "t_handover": 6.18,
+   "t_release": 6.88,
+   "window_start_s": 2.78,
+   "window_end_s": 7.78,
+   "window_ok": true
+  },
+  "window": [
+   2.78,
+   7.78
+  ],
+  "right_state_after_grasp": 0.575,
+  "left_state_at_end": 0.756,
+  "right_tool_rise_m": 0.278,
+  "right_tool_back_m": 0.093,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 29,
+  "events": {
+   "t_right_open": 1.42,
+   "t_grasp": 2.64,
+   "t_left_open": 4.06,
+   "t_handover": 5.68,
+   "t_release": 6.4,
+   "window_start_s": 2.14,
+   "window_end_s": 7.14,
+   "window_ok": true
+  },
+  "window": [
+   2.14,
+   7.14
+  ],
+  "right_state_after_grasp": 0.561,
+  "left_state_at_end": 0.806,
+  "right_tool_rise_m": 0.284,
+  "right_tool_back_m": 0.05,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 30,
+  "events": {
+   "t_right_open": 1.38,
+   "t_grasp": 2.4,
+   "t_left_open": 3.7,
+   "t_handover": 4.74,
+   "t_release": 5.24,
+   "window_start_s": 1.9,
+   "window_end_s": 6.9,
+   "window_ok": true
+  },
+  "window": [
+   1.9,
+   6.9
+  ],
+  "right_state_after_grasp": 0.566,
+  "left_state_at_end": 0.785,
+  "right_tool_rise_m": 0.267,
+  "right_tool_back_m": 0.118,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 31,
+  "events": {
+   "t_right_open": 1.46,
+   "t_grasp": 2.62,
+   "t_left_open": 4.08,
+   "t_handover": 5.24,
+   "t_release": 5.74,
+   "window_start_s": 2.12,
+   "window_end_s": 7.12,
+   "window_ok": true
+  },
+  "window": [
+   2.12,
+   7.12
+  ],
+  "right_state_after_grasp": 0.559,
+  "left_state_at_end": 0.795,
+  "right_tool_rise_m": 0.276,
+  "right_tool_back_m": 0.128,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 32,
+  "events": {
+   "t_right_open": 1.48,
+   "t_grasp": 3.04,
+   "t_left_open": 4.4,
+   "t_handover": 5.6,
+   "t_release": 6.32,
+   "window_start_s": 2.54,
+   "window_end_s": 7.54,
+   "window_ok": true
+  },
+  "window": [
+   2.54,
+   7.54
+  ],
+  "right_state_after_grasp": 0.572,
+  "left_state_at_end": 0.642,
+  "right_tool_rise_m": 0.273,
+  "right_tool_back_m": 0.081,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 33,
+  "events": {
+   "t_right_open": 1.14,
+   "t_grasp": 3.66,
+   "t_left_open": 4.82,
+   "t_handover": 5.92,
+   "t_release": 6.5,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.57,
+  "left_state_at_end": 0.815,
+  "right_tool_rise_m": 0.26,
+  "right_tool_back_m": 0.085,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 34,
+  "events": {
+   "t_right_open": 1.5,
+   "t_grasp": 2.82,
+   "t_left_open": 4.24,
+   "t_handover": 6.36,
+   "t_release": 6.9,
+   "window_start_s": 2.32,
+   "window_end_s": 7.32,
+   "window_ok": false
+  },
+  "status": "fail: window"
+ },
+ {
+  "episode": 35,
+  "events": {
+   "t_right_open": 1.52,
+   "t_grasp": 3.36,
+   "t_left_open": 4.76,
+   "t_handover": 6.1,
+   "t_release": 7.14,
+   "window_start_s": 2.86,
+   "window_end_s": 7.86,
+   "window_ok": true
+  },
+  "window": [
+   2.86,
+   7.86
+  ],
+  "right_state_after_grasp": 0.573,
+  "left_state_at_end": 0.603,
+  "right_tool_rise_m": 0.291,
+  "right_tool_back_m": 0.092,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 36,
+  "events": {
+   "t_right_open": 1.54,
+   "t_grasp": 3.3,
+   "t_left_open": 4.84,
+   "t_handover": 5.78,
+   "t_release": 6.3,
+   "window_start_s": 2.8,
+   "window_end_s": 7.8,
+   "window_ok": true
+  },
+  "window": [
+   2.8,
+   7.8
+  ],
+  "right_state_after_grasp": 0.572,
+  "left_state_at_end": 0.565,
+  "right_tool_rise_m": 0.28,
+  "right_tool_back_m": 0.109,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 37,
+  "events": {
+   "t_right_open": 1.48,
+   "t_grasp": 2.92,
+   "t_left_open": 4.32,
+   "t_handover": 6.76,
+   "t_release": 7.3,
+   "window_start_s": 2.42,
+   "window_end_s": 7.42,
+   "window_ok": false
+  },
+  "status": "fail: window"
+ },
+ {
+  "episode": 38,
+  "events": {
+   "t_right_open": 1.38,
+   "t_grasp": 3.28,
+   "t_left_open": 4.6,
+   "t_handover": 6.06,
+   "t_release": 6.4,
+   "window_start_s": 2.78,
+   "window_end_s": 7.78,
+   "window_ok": true
+  },
+  "window": [
+   2.78,
+   7.78
+  ],
+  "right_state_after_grasp": 0.573,
+  "left_state_at_end": 0.571,
+  "right_tool_rise_m": 0.288,
+  "right_tool_back_m": 0.116,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 39,
+  "events": {
+   "t_right_open": 1.42,
+   "t_grasp": 3.8,
+   "t_left_open": 5.1,
+   "t_handover": 6.5,
+   "t_release": 7.24,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.559,
+  "left_state_at_end": 0.759,
+  "right_tool_rise_m": 0.283,
+  "right_tool_back_m": 0.108,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 40,
+  "events": {
+   "t_right_open": 1.44,
+   "t_grasp": 4.48,
+   "t_left_open": 6.0,
+   "t_handover": 6.86,
+   "t_release": 7.16,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.566,
+  "left_state_at_end": 0.801,
+  "right_tool_rise_m": 0.276,
+  "right_tool_back_m": 0.06,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 41,
+  "events": {
+   "t_right_open": 1.32,
+   "t_grasp": 4.02,
+   "t_left_open": 5.36,
+   "t_handover": 6.94,
+   "t_release": 7.56,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": false
+  },
+  "status": "fail: window"
+ },
+ {
+  "episode": 42,
+  "events": {
+   "t_right_open": 1.66,
+   "t_grasp": 3.1,
+   "t_left_open": 4.54,
+   "t_handover": 6.12,
+   "t_release": 6.74,
+   "window_start_s": 2.6,
+   "window_end_s": 7.6,
+   "window_ok": true
+  },
+  "window": [
+   2.6,
+   7.6
+  ],
+  "right_state_after_grasp": 0.568,
+  "left_state_at_end": 0.821,
+  "right_tool_rise_m": 0.282,
+  "right_tool_back_m": 0.126,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 43,
+  "events": {
+   "t_right_open": 1.52,
+   "t_grasp": 3.06,
+   "t_left_open": 4.28,
+   "t_handover": 5.84,
+   "t_release": 6.44,
+   "window_start_s": 2.56,
+   "window_end_s": 7.56,
+   "window_ok": true
+  },
+  "window": [
+   2.56,
+   7.56
+  ],
+  "right_state_after_grasp": 0.571,
+  "left_state_at_end": 0.578,
+  "right_tool_rise_m": 0.278,
+  "right_tool_back_m": 0.117,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 44,
+  "events": {
+   "t_right_open": 1.26,
+   "t_grasp": 3.92,
+   "t_left_open": 5.1,
+   "t_handover": 6.42,
+   "t_release": 6.98,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.579,
+  "left_state_at_end": 0.564,
+  "right_tool_rise_m": 0.265,
+  "right_tool_back_m": 0.076,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 45,
+  "events": {
+   "t_right_open": 1.16,
+   "t_grasp": 2.64,
+   "t_left_open": 3.84,
+   "t_handover": 5.2,
+   "t_release": 5.72,
+   "window_start_s": 2.14,
+   "window_end_s": 7.14,
+   "window_ok": true
+  },
+  "window": [
+   2.14,
+   7.14
+  ],
+  "right_state_after_grasp": 0.581,
+  "left_state_at_end": 0.677,
+  "right_tool_rise_m": 0.265,
+  "right_tool_back_m": 0.141,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 46,
+  "events": {
+   "t_right_open": 1.32,
+   "t_grasp": 2.88,
+   "t_left_open": 4.24,
+   "t_handover": 6.3,
+   "t_release": 6.88,
+   "window_start_s": 2.38,
+   "window_end_s": 7.38,
+   "window_ok": true
+  },
+  "window": [
+   2.38,
+   7.38
+  ],
+  "right_state_after_grasp": 0.55,
+  "left_state_at_end": 0.585,
+  "right_tool_rise_m": 0.273,
+  "right_tool_back_m": 0.028,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and lets go, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 47,
+  "events": {
+   "t_right_open": 1.3,
+   "t_grasp": 3.08,
+   "t_left_open": 6.32,
+   "t_handover": 7.88,
+   "t_release": 7.88,
+   "window_start_s": 2.58,
+   "window_end_s": 7.58,
+   "window_ok": false
+  },
+  "status": "fail: window"
+ },
+ {
+  "episode": 48,
+  "events": {
+   "t_right_open": 1.28,
+   "t_grasp": 3.74,
+   "t_left_open": 4.94,
+   "t_handover": 6.46,
+   "t_release": 6.94,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.573,
+  "left_state_at_end": 0.591,
+  "right_tool_rise_m": 0.265,
+  "right_tool_back_m": 0.081,
+  "left_opens_in_window": true,
+  "status": "use",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ },
+ {
+  "episode": 49,
+  "events": {
+   "t_right_open": 1.2,
+   "t_grasp": 3.54,
+   "t_left_open": 4.88,
+   "t_handover": 5.94,
+   "t_release": 6.66,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "window": [
+   2.98,
+   7.98
+  ],
+  "right_state_after_grasp": 0.569,
+  "left_state_at_end": 0.568,
+  "right_tool_rise_m": 0.261,
+  "right_tool_back_m": 0.121,
+  "left_opens_in_window": true,
+  "status": "spare",
+  "action_text": "The right arm closes its gripper on the red cube, lifts it and carries it toward the left arm. The left arm opens its gripper and closes it on the cube, then the right gripper opens and the right arm moves back to the right, leaving the red cube held by the left arm."
+ }
+]

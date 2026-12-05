@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+# data, results and weights are kept outside this repository
+results/
+conditions/
+runs/
+*.mp4
+*.png
+*.jpg
+*.safetensors
+*.pt
+*.pth

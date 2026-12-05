@@ -1,0 +1,1874 @@
+[
+ {
+  "episode": 0,
+  "seed": 2000,
+  "object_start_xy": [
+   0.1571,
+   0.5129
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1664,
+   0.4752
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.28,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 1,
+  "seed": 2001,
+  "object_start_xy": [
+   0.1167,
+   0.4162
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1062,
+   0.5242
+  ],
+  "events": {
+   "t_first_finger_touch": 3.92,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.92,
+   "t_peg_pin_first_touch": 7.32,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 2,
+  "seed": 2002,
+  "object_start_xy": [
+   0.1655,
+   0.4595
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1486,
+   0.5348
+  ],
+  "events": {
+   "t_first_finger_touch": 3.86,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.86,
+   "t_peg_pin_first_touch": 7.26,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 3,
+  "seed": 2003,
+  "object_start_xy": [
+   0.1492,
+   0.4891
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1654,
+   0.5694
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.32,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 4,
+  "seed": 2004,
+  "object_start_xy": [
+   0.1588,
+   0.5609
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1514,
+   0.5517
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.36,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 5,
+  "seed": 2005,
+  "object_start_xy": [
+   0.1181,
+   0.5863
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1249,
+   0.5674
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.36,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 6,
+  "seed": 2006,
+  "object_start_xy": [
+   0.1242,
+   0.5944
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1735,
+   0.5478
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.38,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 7,
+  "seed": 2007,
+  "object_start_xy": [
+   0.1644,
+   0.454
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1239,
+   0.5669
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.18,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.14,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 8,
+  "seed": 2008,
+  "object_start_xy": [
+   0.1268,
+   0.4145
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1821,
+   0.5371
+  ],
+  "events": {
+   "t_first_finger_touch": 3.72,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.72,
+   "t_peg_pin_first_touch": 7.58,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": false
+  },
+  "end_s": null,
+  "status": "fail"
+ },
+ {
+  "episode": 9,
+  "seed": 2009,
+  "object_start_xy": [
+   0.106,
+   0.5741
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1348,
+   0.4081
+  ],
+  "events": {
+   "t_first_finger_touch": 3.86,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.86,
+   "t_peg_pin_first_touch": 7.16,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 10,
+  "seed": 2010,
+  "object_start_xy": [
+   0.1042,
+   0.481
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1063,
+   0.4976
+  ],
+  "events": {
+   "t_first_finger_touch": 3.92,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.92,
+   "t_peg_pin_first_touch": 7.22,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 11,
+  "seed": 2011,
+  "object_start_xy": [
+   0.1927,
+   0.5078
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1173,
+   0.5216
+  ],
+  "events": {
+   "t_first_finger_touch": 3.94,
+   "t_right_first_touch": 4.18,
+   "t_left_first_touch": 3.94,
+   "t_peg_pin_first_touch": 7.26,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 12,
+  "seed": 2012,
+  "object_start_xy": [
+   0.1071,
+   0.4756
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1565,
+   0.5242
+  ],
+  "events": {
+   "t_first_finger_touch": 3.94,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.94,
+   "t_peg_pin_first_touch": 7.28,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 13,
+  "seed": 2013,
+  "object_start_xy": [
+   0.1675,
+   0.5913
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.14,
+   0.5264
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.28,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 14,
+  "seed": 2014,
+  "object_start_xy": [
+   0.1186,
+   0.4603
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.101,
+   0.4792
+  ],
+  "events": {
+   "t_first_finger_touch": 3.92,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.92,
+   "t_peg_pin_first_touch": 7.48,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 15,
+  "seed": 2015,
+  "object_start_xy": [
+   0.1738,
+   0.5035
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1548,
+   0.5889
+  ],
+  "events": {
+   "t_first_finger_touch": 3.84,
+   "t_right_first_touch": 4.24,
+   "t_left_first_touch": 3.84,
+   "t_peg_pin_first_touch": 7.1,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 16,
+  "seed": 2016,
+  "object_start_xy": [
+   0.1897,
+   0.546
+  ],
+  "act_success": false,
+  "end_success": false,
+  "ee_end_success": false,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1258,
+   0.4924
+  ],
+  "end_s": null,
+  "status": "fail"
+ },
+ {
+  "episode": 17,
+  "seed": 2017,
+  "object_start_xy": [
+   0.1021,
+   0.5534
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1879,
+   0.5862
+  ],
+  "events": {
+   "t_first_finger_touch": 3.32,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.32,
+   "t_peg_pin_first_touch": 7.06,
+   "window_start_s": 2.82,
+   "window_end_s": 7.82,
+   "window_ok": true
+  },
+  "end_s": 7.82,
+  "status": "use"
+ },
+ {
+  "episode": 18,
+  "seed": 2018,
+  "object_start_xy": [
+   0.1882,
+   0.4209
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1694,
+   0.4893
+  ],
+  "events": {
+   "t_first_finger_touch": 3.92,
+   "t_right_first_touch": 4.16,
+   "t_left_first_touch": 3.92,
+   "t_peg_pin_first_touch": 7.26,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 19,
+  "seed": 2019,
+  "object_start_xy": [
+   0.1903,
+   0.4786
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1362,
+   0.5761
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.22,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 20,
+  "seed": 2020,
+  "object_start_xy": [
+   0.1986,
+   0.5747
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1728,
+   0.4674
+  ],
+  "events": {
+   "t_first_finger_touch": 3.86,
+   "t_right_first_touch": 4.16,
+   "t_left_first_touch": 3.86,
+   "t_peg_pin_first_touch": 7.26,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 21,
+  "seed": 2021,
+  "object_start_xy": [
+   0.1606,
+   0.5467
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1687,
+   0.5994
+  ],
+  "events": {
+   "t_first_finger_touch": 3.82,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.82,
+   "t_peg_pin_first_touch": 7.34,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 22,
+  "seed": 2022,
+  "object_start_xy": [
+   0.1009,
+   0.4998
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.195,
+   0.5371
+  ],
+  "events": {
+   "t_first_finger_touch": 3.8,
+   "t_right_first_touch": 4.24,
+   "t_left_first_touch": 3.8,
+   "t_peg_pin_first_touch": 7.22,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 23,
+  "seed": 2023,
+  "object_start_xy": [
+   0.1322,
+   0.5781
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1873,
+   0.4283
+  ],
+  "events": {
+   "t_first_finger_touch": 3.72,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.72,
+   "t_peg_pin_first_touch": 7.26,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 24,
+  "seed": 2024,
+  "object_start_xy": [
+   0.1588,
+   0.5398
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1956,
+   0.441
+  ],
+  "events": {
+   "t_first_finger_touch": 3.72,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.72,
+   "t_peg_pin_first_touch": 7.18,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 25,
+  "seed": 2025,
+  "object_start_xy": [
+   0.1135,
+   0.5776
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1554,
+   0.4776
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.3,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 26,
+  "seed": 2026,
+  "object_start_xy": [
+   0.1219,
+   0.4826
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1911,
+   0.4959
+  ],
+  "events": {
+   "t_first_finger_touch": 3.94,
+   "t_right_first_touch": 4.1,
+   "t_left_first_touch": 3.94,
+   "t_peg_pin_first_touch": 7.08,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 27,
+  "seed": 2027,
+  "object_start_xy": [
+   0.1802,
+   0.5808
+  ],
+  "act_success": false,
+  "end_success": false,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1125,
+   0.5068
+  ],
+  "end_s": null,
+  "status": "fail"
+ },
+ {
+  "episode": 28,
+  "seed": 2028,
+  "object_start_xy": [
+   0.1085,
+   0.435
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1737,
+   0.5195
+  ],
+  "events": {
+   "t_first_finger_touch": 3.86,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.86,
+   "t_peg_pin_first_touch": 7.38,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 29,
+  "seed": 2029,
+  "object_start_xy": [
+   0.1138,
+   0.4528
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1376,
+   0.49
+  ],
+  "events": {
+   "t_first_finger_touch": 3.94,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.94,
+   "t_peg_pin_first_touch": 7.54,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": false
+  },
+  "end_s": null,
+  "status": "fail"
+ },
+ {
+  "episode": 30,
+  "seed": 2030,
+  "object_start_xy": [
+   0.1361,
+   0.5348
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.129,
+   0.5993
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.18,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 31,
+  "seed": 2031,
+  "object_start_xy": [
+   0.1379,
+   0.5357
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1412,
+   0.553
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.32,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 32,
+  "seed": 2032,
+  "object_start_xy": [
+   0.1956,
+   0.577
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.127,
+   0.5194
+  ],
+  "events": {
+   "t_first_finger_touch": 3.94,
+   "t_right_first_touch": 4.14,
+   "t_left_first_touch": 3.94,
+   "t_peg_pin_first_touch": 7.22,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 33,
+  "seed": 2033,
+  "object_start_xy": [
+   0.1383,
+   0.5936
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1578,
+   0.4564
+  ],
+  "events": {
+   "t_first_finger_touch": 3.86,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.86,
+   "t_peg_pin_first_touch": 7.24,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 34,
+  "seed": 2034,
+  "object_start_xy": [
+   0.1079,
+   0.5773
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1564,
+   0.5749
+  ],
+  "events": {
+   "t_first_finger_touch": 3.86,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.86,
+   "t_peg_pin_first_touch": 7.44,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 35,
+  "seed": 2035,
+  "object_start_xy": [
+   0.1154,
+   0.5649
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1044,
+   0.5298
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.56,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": false
+  },
+  "end_s": null,
+  "status": "fail"
+ },
+ {
+  "episode": 36,
+  "seed": 2036,
+  "object_start_xy": [
+   0.1845,
+   0.443
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.176,
+   0.5727
+  ],
+  "events": {
+   "t_first_finger_touch": 3.8,
+   "t_right_first_touch": 4.14,
+   "t_left_first_touch": 3.8,
+   "t_peg_pin_first_touch": 7.32,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 37,
+  "seed": 2037,
+  "object_start_xy": [
+   0.159,
+   0.5042
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1472,
+   0.4807
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.24,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.3,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 38,
+  "seed": 2038,
+  "object_start_xy": [
+   0.1929,
+   0.4445
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1299,
+   0.4834
+  ],
+  "events": {
+   "t_first_finger_touch": 3.94,
+   "t_right_first_touch": 4.16,
+   "t_left_first_touch": 3.94,
+   "t_peg_pin_first_touch": 7.28,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 39,
+  "seed": 2039,
+  "object_start_xy": [
+   0.1789,
+   0.5878
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1572,
+   0.483
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.18,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.34,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 40,
+  "seed": 2040,
+  "object_start_xy": [
+   0.1986,
+   0.4332
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1937,
+   0.4092
+  ],
+  "events": {
+   "t_first_finger_touch": 3.32,
+   "t_right_first_touch": 4.12,
+   "t_left_first_touch": 3.32,
+   "t_peg_pin_first_touch": 7.04,
+   "window_start_s": 2.82,
+   "window_end_s": 7.82,
+   "window_ok": true
+  },
+  "end_s": 7.82,
+  "status": "use"
+ },
+ {
+  "episode": 41,
+  "seed": 2041,
+  "object_start_xy": [
+   0.1939,
+   0.4681
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.154,
+   0.4246
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.18,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.1,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 42,
+  "seed": 2042,
+  "object_start_xy": [
+   0.178,
+   0.5242
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1383,
+   0.5828
+  ],
+  "events": {
+   "t_first_finger_touch": 3.86,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.86,
+   "t_peg_pin_first_touch": 7.18,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 43,
+  "seed": 2043,
+  "object_start_xy": [
+   0.1006,
+   0.4518
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1822,
+   0.4801
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.24,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 44,
+  "seed": 2044,
+  "object_start_xy": [
+   0.1398,
+   0.4506
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1505,
+   0.468
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.14,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 45,
+  "seed": 2045,
+  "object_start_xy": [
+   0.1844,
+   0.5771
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1939,
+   0.4385
+  ],
+  "events": {
+   "t_first_finger_touch": 3.76,
+   "t_right_first_touch": 4.16,
+   "t_left_first_touch": 3.76,
+   "t_peg_pin_first_touch": 7.2,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 46,
+  "seed": 2046,
+  "object_start_xy": [
+   0.1895,
+   0.5192
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1847,
+   0.4682
+  ],
+  "events": {
+   "t_first_finger_touch": 3.84,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.84,
+   "t_peg_pin_first_touch": 7.12,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 47,
+  "seed": 2047,
+  "object_start_xy": [
+   0.1738,
+   0.5807
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1961,
+   0.5124
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.18,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.2,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 48,
+  "seed": 2048,
+  "object_start_xy": [
+   0.159,
+   0.4274
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1013,
+   0.5795
+  ],
+  "events": {
+   "t_first_finger_touch": 3.94,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.94,
+   "t_peg_pin_first_touch": 7.26,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 49,
+  "seed": 2049,
+  "object_start_xy": [
+   0.1107,
+   0.4996
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1484,
+   0.5242
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.24,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.32,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 50,
+  "seed": 2050,
+  "object_start_xy": [
+   0.1317,
+   0.5534
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1005,
+   0.4461
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.16,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 51,
+  "seed": 2051,
+  "object_start_xy": [
+   0.1727,
+   0.4538
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1849,
+   0.4111
+  ],
+  "events": {
+   "t_first_finger_touch": 3.76,
+   "t_right_first_touch": 4.16,
+   "t_left_first_touch": 3.76,
+   "t_peg_pin_first_touch": 7.2,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 52,
+  "seed": 2052,
+  "object_start_xy": [
+   0.1513,
+   0.5005
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1967,
+   0.4956
+  ],
+  "events": {
+   "t_first_finger_touch": 3.92,
+   "t_right_first_touch": 4.24,
+   "t_left_first_touch": 3.92,
+   "t_peg_pin_first_touch": 7.18,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 53,
+  "seed": 2053,
+  "object_start_xy": [
+   0.1365,
+   0.5604
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1247,
+   0.4015
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.34,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 54,
+  "seed": 2054,
+  "object_start_xy": [
+   0.1508,
+   0.5588
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1054,
+   0.5474
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.4,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 55,
+  "seed": 2055,
+  "object_start_xy": [
+   0.192,
+   0.5912
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1831,
+   0.4115
+  ],
+  "events": {
+   "t_first_finger_touch": 3.8,
+   "t_right_first_touch": 4.16,
+   "t_left_first_touch": 3.8,
+   "t_peg_pin_first_touch": 7.44,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 56,
+  "seed": 2056,
+  "object_start_xy": [
+   0.1711,
+   0.4536
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1304,
+   0.5109
+  ],
+  "events": {
+   "t_first_finger_touch": 3.92,
+   "t_right_first_touch": 4.16,
+   "t_left_first_touch": 3.92,
+   "t_peg_pin_first_touch": 7.28,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 57,
+  "seed": 2057,
+  "object_start_xy": [
+   0.1216,
+   0.5567
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1538,
+   0.4566
+  ],
+  "events": {
+   "t_first_finger_touch": 3.74,
+   "t_right_first_touch": 4.18,
+   "t_left_first_touch": 3.74,
+   "t_peg_pin_first_touch": 7.22,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 58,
+  "seed": 2058,
+  "object_start_xy": [
+   0.1969,
+   0.5459
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1974,
+   0.4167
+  ],
+  "events": {
+   "t_first_finger_touch": 3.32,
+   "t_right_first_touch": 4.16,
+   "t_left_first_touch": 3.32,
+   "t_peg_pin_first_touch": 7.0,
+   "window_start_s": 2.82,
+   "window_end_s": 7.82,
+   "window_ok": true
+  },
+  "end_s": 7.82,
+  "status": "use"
+ },
+ {
+  "episode": 59,
+  "seed": 2059,
+  "object_start_xy": [
+   0.1786,
+   0.4993
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1869,
+   0.5671
+  ],
+  "events": {
+   "t_first_finger_touch": 3.76,
+   "t_right_first_touch": 4.24,
+   "t_left_first_touch": 3.76,
+   "t_peg_pin_first_touch": 7.2,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 60,
+  "seed": 2060,
+  "object_start_xy": [
+   0.118,
+   0.5685
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1844,
+   0.551
+  ],
+  "events": {
+   "t_first_finger_touch": 3.8,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.8,
+   "t_peg_pin_first_touch": 7.22,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 61,
+  "seed": 2061,
+  "object_start_xy": [
+   0.1757,
+   0.5424
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1986,
+   0.4423
+  ],
+  "events": {
+   "t_first_finger_touch": 3.32,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.32,
+   "t_peg_pin_first_touch": 6.96,
+   "window_start_s": 2.82,
+   "window_end_s": 7.82,
+   "window_ok": true
+  },
+  "end_s": 7.82,
+  "status": "use"
+ },
+ {
+  "episode": 62,
+  "seed": 2062,
+  "object_start_xy": [
+   0.124,
+   0.5464
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1611,
+   0.4239
+  ],
+  "events": {
+   "t_first_finger_touch": 3.84,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.84,
+   "t_peg_pin_first_touch": 7.3,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 63,
+  "seed": 2063,
+  "object_start_xy": [
+   0.1051,
+   0.5294
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1058,
+   0.4206
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.2,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 64,
+  "seed": 2064,
+  "object_start_xy": [
+   0.1905,
+   0.5667
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1151,
+   0.4658
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.16,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.12,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 65,
+  "seed": 2065,
+  "object_start_xy": [
+   0.1762,
+   0.4681
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.101,
+   0.5319
+  ],
+  "events": {
+   "t_first_finger_touch": 3.9,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.9,
+   "t_peg_pin_first_touch": 7.2,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 66,
+  "seed": 2066,
+  "object_start_xy": [
+   0.1156,
+   0.4792
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1334,
+   0.5168
+  ],
+  "events": {
+   "t_first_finger_touch": 3.94,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.94,
+   "t_peg_pin_first_touch": 7.46,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 67,
+  "seed": 2067,
+  "object_start_xy": [
+   0.1191,
+   0.4003
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1238,
+   0.4418
+  ],
+  "events": {
+   "t_first_finger_touch": 3.88,
+   "t_right_first_touch": 4.22,
+   "t_left_first_touch": 3.88,
+   "t_peg_pin_first_touch": 7.18,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "use"
+ },
+ {
+  "episode": 68,
+  "seed": 2068,
+  "object_start_xy": [
+   0.1786,
+   0.5624
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1237,
+   0.4789
+  ],
+  "events": {
+   "t_first_finger_touch": 3.92,
+   "t_right_first_touch": 4.18,
+   "t_left_first_touch": 3.92,
+   "t_peg_pin_first_touch": 7.34,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "spare"
+ },
+ {
+  "episode": 69,
+  "seed": 2069,
+  "object_start_xy": [
+   0.1754,
+   0.4693
+  ],
+  "act_success": true,
+  "end_success": true,
+  "ee_end_success": true,
+  "states": "qpos (joint-space replay)",
+  "socket_start_xy": [
+   -0.1781,
+   0.5152
+  ],
+  "events": {
+   "t_first_finger_touch": 3.92,
+   "t_right_first_touch": 4.2,
+   "t_left_first_touch": 3.92,
+   "t_peg_pin_first_touch": 7.2,
+   "window_start_s": 2.98,
+   "window_end_s": 7.98,
+   "window_ok": true
+  },
+  "end_s": 7.98,
+  "status": "spare"
+ }
+]

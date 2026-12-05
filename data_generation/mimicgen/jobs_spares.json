@@ -1,0 +1,2082 @@
+[
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_1"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_1"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_47",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_47"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_47",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_47"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_95",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_95"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_95",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_95"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_142",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_142"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_142",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_142"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_190",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_190"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_190",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_190"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_236",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_236"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_236",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_236"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_284",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_284"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_284",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_284"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_331",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_331"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_331",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_331"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_379",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_379"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_379",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_379"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_426",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_426"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_426",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_426"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_473",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_473"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_473",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_473"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_520",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_520"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_520",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_520"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_568",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_568"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_568",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_568"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_615",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_615"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_615",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_615"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_663",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_663"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_663",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_663"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_709",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_709"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_709",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_709"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_757",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_757"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_757",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_757"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_804",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_804"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_804",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_804"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_852",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_852"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_852",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_852"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_898"
+},
+{
+"task": "stack",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d0/demo_898"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_1"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_1"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_49",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_49"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_49",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_49"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_95",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_95"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_95",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_95"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_143",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_143"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_143",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_143"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_190",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_190"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_190",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_190"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_237",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_237"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_237",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_237"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_284",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_284"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_284",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_284"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_332",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_332"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_332",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_332"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_378",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_378"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_378",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_378"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_426",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_426"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_426",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_426"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_473",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_473"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_473",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_473"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_521",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_521"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_521",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_521"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_567",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_567"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_567",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_567"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_615",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_615"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_615",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_615"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_662",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_662"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_662",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_662"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_709",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_709"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_709",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_709"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_756",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_756"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_756",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_756"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_804",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_804"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_804",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_804"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_850",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_850"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_850",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_850"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_898"
+},
+{
+"task": "stack",
+"file": "d1",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_d1/demo_898"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_1"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_1"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_100",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_100"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_100",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_100"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_200",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_200"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_200",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_200"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_300",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_300"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_300",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_300"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_400",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_400"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_400",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_400"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_499",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_499"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_499",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_499"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_599",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_599"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_599",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_599"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_699",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_699"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_699",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_699"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_799",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_799"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_799",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_799"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_898"
+},
+{
+"task": "stack_three",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/stack_three_d0/demo_898"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_1"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_1"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_100",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_100"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_100",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_100"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_200",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_200"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_200",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_200"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_300",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_300"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_300",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_300"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_400",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_400"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_400",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_400"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_499",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_499"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_499",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_499"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_599",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_599"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_599",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_599"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_699",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_699"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_699",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_699"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_799",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_799"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_799",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_799"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_898"
+},
+{
+"task": "square",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/square_d0/demo_898"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_1"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_1"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_100",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_100"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_100",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_100"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_200",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_200"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_200",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_200"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_300",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_300"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_300",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_300"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_400",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_400"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_400",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_400"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_499",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_499"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_499",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_499"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_599",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_599"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_599",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_599"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_699",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_699"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_699",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_699"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_799",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_799"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_799",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_799"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_898"
+},
+{
+"task": "threading",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/threading_d0/demo_898"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_1"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_1"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_100",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_100"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_100",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_100"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_200",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_200"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_200",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_200"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_300",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_300"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_300",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_300"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_400",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_400"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_400",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_400"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_499",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_499"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_499",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_499"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_599",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_599"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_599",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_599"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_699",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_699"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_699",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_699"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_799",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_799"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_799",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_799"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_898"
+},
+{
+"task": "coffee",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_d0/demo_898"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_1"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_1"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_100",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_100"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_100",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_100"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_200",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_200"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_200",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_200"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_300",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_300"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_300",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_300"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_400",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_400"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_400",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_400"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_499",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_499"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_499",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_499"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_599",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_599"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_599",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_599"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_699",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_699"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_699",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_699"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_799",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_799"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_799",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_799"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_898"
+},
+{
+"task": "coffee_preparation",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/coffee_preparation_d0/demo_898"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_1"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_1"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_100",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_100"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_100",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_100"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_200",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_200"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_200",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_200"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_300",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_300"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_300",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_300"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_400",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_400"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_400",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_400"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_499",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_499"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_499",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_499"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_599",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_599"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_599",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_599"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_699",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_699"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_699",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_699"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_799",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_799"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_799",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_799"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_898"
+},
+{
+"task": "three_piece_assembly",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/three_piece_assembly_d0/demo_898"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_1"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_1"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_100",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_100"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_100",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_100"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_200",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_200"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_200",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_200"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_300",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_300"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_300",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_300"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_400",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_400"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_400",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_400"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_499",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_499"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_499",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_499"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_599",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_599"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_599",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_599"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_699",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_699"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_699",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_699"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_799",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_799"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_799",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_799"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_898"
+},
+{
+"task": "hammer_cleanup",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/hammer_cleanup_d0/demo_898"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_1"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_1"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_100",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_100"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_100",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_100"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_200",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_200"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_200",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_200"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_300",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_300"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_300",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_300"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_400",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_400"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_400",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_400"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_499",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_499"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_499",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_499"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_599",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_599"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_599",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_599"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_699",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_699"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_699",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_699"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_799",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_799"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_799",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_799"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_898"
+},
+{
+"task": "mug_cleanup",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/mug_cleanup_d0/demo_898"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_1",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_1"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_1",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_1"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_100",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_100"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_100",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_100"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_200",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_200"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_200",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_200"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_300",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_300"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_300",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_300"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_400",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_400"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_400",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_400"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_499",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_499"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_499",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_499"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_599",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_599"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_599",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_599"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_699",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_699"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_699",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_699"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_799",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_799"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_799",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_799"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_898",
+"camera": "threequarter",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_898"
+},
+{
+"task": "kitchen",
+"file": "d0",
+"demo": "demo_898",
+"camera": "agentview",
+"split": "train",
+"episode_key": "mimicgen/kitchen_d0/demo_898"
+}
+]

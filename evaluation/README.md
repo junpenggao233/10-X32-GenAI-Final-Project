@@ -1,0 +1,11 @@
+# Evaluation of the 50 test videos
+
+| Folder | Content |
+|---|---|
+| `GRADER_INSTRUCTIONS.md` | the exact instructions that the two AI graders receive: the rubric and the request texts of round 1 and round 2 of the final grading, and the rubric of the reward of the bonus track |
+| `grading/` | the midway grading: the percentages of the Baseline row of the midway report (44 / 62 / 12 / 76 / 10 %), made with other graders than the final grading. `rubric.md`: the five checks; `make_sheets.py`: frame sheets for the graders; `grades_gpt.csv`, `grades_claude.csv`: round 1; `compare.py`: the 57 decisions on which the graders differ; `round2.md`, `round2_*.csv`: round 2; `adjudication.csv` and `human_review.csv`: the remaining decisions; `build_consensus.py` writes `consensus.csv`, the final labels. `rubric_v2.md` adds the rules found in the human review; later gradings use it. The grade files (`*.csv`, except the test list `videos.csv`) are result data and are not part of this repository |
+| `final_grading/` | the grading behind the rows of Table 1 in the final report: two graders (Claude Opus 5.5 and Sol 6.2) grade every video on their own, decide their disagreements in a second round, the remaining decisions are made from frame strips, and a human reviewer decides every disputed check. `grade_videos.py` runs the steps for any folder of generated test videos, `summarize.py` writes the table rows; The baseline videos graded this way pass 20 / 20 / 10 / 34 / 0 % of the five checks. It uses `grading/videos.csv` and `grading/rubric_v2.md` |
+| `flow/` | `flow_metrics.py`: optical-flow error $`e_\mathrm{flow}`$ between a generated and a simulated video (RAFT, per pixel), with a calibration on changed copies of the simulated videos. `python flow_metrics.py --root <folder with ids.txt, videos/gen/<id>.mp4, videos/sim/<id>.mp4>`. Needs the RAFT source tree and `raft-things.pth` in `~/sim_video/third_party/RAFT-master`. The baseline has a mean $`e_\mathrm{flow}`$ of 0.914 |
+
+The scripts of `grading/` and `flow/` are copied unchanged from the working folder. `make_sheets.py` and the video scripts in `grading/` read
+videos from folders next to them (`new30/`, `../tasks10/`) that are not part of this folder.

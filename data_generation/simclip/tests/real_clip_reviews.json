@@ -1,0 +1,5 @@
+{
+ "mimicgen_coffee_demo_0_threequarter": {"result": "pass", "reviewer": "claude (simclip v2 test agent), 8-frame sheet", "note": "The gripper holds the pod above the red holder, lowers it in and moves away; in the last second the gray lid turns from upright to flat over the holder (it closes)."},
+ "mimicgen_hammer_cleanup_demo_0_threequarter": {"result": "pass", "reviewer": "claude (simclip v2 test agent), 8-frame sheet + frames 0/12/24/36", "note": "The gripper lowers the gray hammer into the open drawer (frames 0-36), moves to the front of the drawer and pushes it in; at frame 120 the handle no longer sticks out (closed)."},
+ "mimicgen_kitchen_demo_0_threequarter": {"result": "pass", "reviewer": "claude (simclip v2 test agent), 8-frame sheet + frames 0/20/40/110", "note": "The pot with the bread slides fully onto the red mat by frame 40, the gripper opens, rises and moves to the black round button left of the stove and presses it in the last 0.6 s. 'lifts the gripper' and 'onto the red mat' are checked only visually."}
+}

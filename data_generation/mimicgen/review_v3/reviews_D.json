@@ -1,0 +1,242 @@
+[
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "f0 hammer gripped above open drawer; f40 lowered in, fingers open; f120 drawer closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_153_agentview",
+  "result": "pass",
+  "note": "f0 hammer gripped above open drawer; f40 lying in drawer, fingers open; f100 drawer half closed; f120 flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_504_agentview",
+  "result": "pass",
+  "note": "f0 hammer gripped above open drawer; f40 in drawer, released; f100 closing; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "f0 hammer in gripper above open drawer; f40 lowered in; f80-f100 gripper at handle; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_153_threequarter",
+  "result": "pass",
+  "note": "f0 hammer in gripper above open drawer; f40 lowered in; f80 pushing handle; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_504_threequarter",
+  "result": "pass",
+  "note": "f0 hammer in gripper above open drawer; f40 lowered in; f80 pushing handle; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "f0 hammer gripped left of drawer; f40 over drawer, lowering; f80 lying inside, gripper away; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_329_agentview",
+  "result": "pass",
+  "note": "f0 hammer gripped left of drawer; f40 over drawer, lowering; f80 lying inside, gripper away; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_636_agentview",
+  "result": "pass",
+  "note": "f0 hammer gripped beside drawer; f40 over drawer; f80 lying inside, fingers open; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_5_threequarter",
+  "result": "pass",
+  "note": "f0 hammer gripped left of drawer; f40 over drawer; f80 gripper empty, hammer inside; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_307_threequarter",
+  "result": "pass",
+  "note": "f0 hammer gripped beside drawer; f40 lowering into drawer; f80 gripper empty; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_614_threequarter",
+  "result": "pass",
+  "note": "f0 hammer gripped well left of drawer; f40 over drawer; f80 gripper empty; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_592_agentview",
+  "result": "pass",
+  "note": "f0 hammer between fingers left of drawer; f40 over drawer; f80 lying inside, fingers open; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_592_threequarter",
+  "result": "pass",
+  "note": "f0 hammer between fingers left of drawer; f40 over drawer; f80 gripper empty; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_439_agentview",
+  "result": "uncertain",
+  "note": "f0 hammer already between fingers (looks same as 592 'holds'); closing not visible in frames. Into drawer, released, closed f120: true."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_439_threequarter",
+  "result": "uncertain",
+  "note": "f0 hammer already between fingers on table; finger closing not visible. Lifted f40, in drawer f80, drawer closed f120."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_702_agentview",
+  "result": "uncertain",
+  "note": "f0 hammer already between fingers (same look as 592 'holds'); closing not visible. Into drawer, released, closed f120: true."
+ },
+ {
+  "id": "mimicgen_hammer_cleanup_d0_demo_702_threequarter",
+  "result": "uncertain",
+  "note": "f0 hammer already between fingers on table; finger closing not visible. Lifted f40, in drawer f80, drawer closed f120."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "f0 mug gripped at rim over open drawer (already low, small drop); f40 released; f80 in drawer; f120 closed."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_351_agentview",
+  "result": "pass",
+  "note": "f0 mug gripped above open drawer; f40 lowered in, fingers open; f80 mug in drawer; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_614_agentview",
+  "result": "pass",
+  "note": "f0 mug gripped above open drawer; f40 lowered in, fingers open; f80 mug in drawer; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_22_threequarter",
+  "result": "pass",
+  "note": "f0 mug gripped, already partly below drawer rim (small drop); f40 released in drawer; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_351_threequarter",
+  "result": "pass",
+  "note": "f0 mug gripped above drawer; f40 lowered in; f80 gripper away, mug inside; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_614_threequarter",
+  "result": "pass",
+  "note": "f0 mug gripped above drawer; f40 lowered in; f80 gripper away, mug inside; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "f0 mug gripped over table beside drawer; f40 over drawer, lowering; f80 in drawer, released; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_263_agentview",
+  "result": "pass",
+  "note": "f0 mug gripped over table beside drawer; f40 over drawer, lowering; f80 in drawer, released; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_482_agentview",
+  "result": "pass",
+  "note": "f0 mug gripped beside drawer; f40 over drawer, lowering; f80 in drawer, released; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "f0 mug gripped left of drawer; f40 lowering into drawer; f80 mug inside, gripper away; f120 closed."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_263_threequarter",
+  "result": "pass",
+  "note": "f0 mug gripped left of drawer front; f40 lowering in; f80 mug inside, gripper away; f120 closed."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_482_threequarter",
+  "result": "pass",
+  "note": "f0 mug gripped left of drawer; f40 lowering in; f80 mug inside, gripper away; f120 closed."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_789_agentview",
+  "result": "pass",
+  "note": "f0 mug lies in open drawer, gripper above, not holding; f40 fingers touch rim (not mentioned); f120 drawer closed flush."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_789_threequarter",
+  "result": "pass",
+  "note": "f0 mug lies in open drawer; f40 fingers at mug (not mentioned); f80 at handle; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_767_agentview",
+  "result": "pass",
+  "note": "f0 mug lies in open drawer, gripper above; f40 fingers at rim (not mentioned); mug stays inside; f120 closed flush."
+ },
+ {
+  "id": "mimicgen_mug_cleanup_d0_demo_767_threequarter",
+  "result": "pass",
+  "note": "f0 mug lies in open drawer; f40 fingers at mug (not mentioned); f80 at handle; f120 drawer closed."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_1_agentview",
+  "result": "pass",
+  "note": "f0 pot with bread behind mat, gripped; f40 on mat; f80 released; switch tilts f100->f120 under fingers."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_285_agentview",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: pot already stands on mat at f0, only slid a few cm. Release and switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_548_agentview",
+  "result": "pass",
+  "note": "f0 pot with bread just behind mat, gripped; f40 on mat; f80 released; switch tilts f100->f120."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_1_threequarter",
+  "result": "pass",
+  "note": "f0 pot off mat, gripped; f40 on mat, released; f120 fingers at switch (tilt clear in agentview row of demo 1)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_285_threequarter",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: pot already stands on mat at f0 (red all around front), only slid slightly."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_548_threequarter",
+  "result": "pass",
+  "note": "f0 pot off mat, gripped; f40 on mat, released; f120 fingers at switch (tilt clear in agentview row of demo 548)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_22_agentview",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: pot already stands on mat at f0, only slid a few cm. Switch press f100->f120 true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_263_agentview",
+  "result": "pass",
+  "note": "f0 pot with bread clearly behind mat; f40 on mat; switch tilts f100->f120 under fingers."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_570_agentview",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: pot already stands on mat at f0, only slid a few cm. Switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_22_threequarter",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: pot already stands on mat at f0, only slid slightly. Switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_263_threequarter",
+  "result": "pass",
+  "note": "f0 pot off mat, gripper on it; f40 on mat; f120 fingers pushing switch (tilt clear in agentview row)."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_570_threequarter",
+  "result": "fail",
+  "note": "'moves pot to a red mat' false: pot already stands on mat at f0, only slid slightly. Switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_0_agentview",
+  "result": "fail",
+  "note": "'sets the pot down on a red mat' false: pot already rests on mat at f0, no lowering. Release and switch press true."
+ },
+ {
+  "id": "mimicgen_kitchen_d0_demo_0_threequarter",
+  "result": "fail",
+  "note": "'sets the pot down on a red mat' false: pot already rests on mat at f0. 'Already holds' not visible either."
+ }
+]

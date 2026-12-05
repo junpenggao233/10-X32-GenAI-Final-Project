@@ -1,0 +1,182 @@
+[
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_373_agentview",
+  "result": "pass",
+  "note": "Block in base at f0; fingers open at f0, closed by f40; piece lifted, lowered and seated over block, gripper still on it."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_373_threequarter",
+  "result": "pass",
+  "note": "Block upright in base; open fingers close on knob between f0 and f40; piece lifted, ends seated on base over block."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_789_agentview",
+  "result": "pass",
+  "note": "Block in base; fingers open at f0, closed at f40; piece lifted and lowered, seated on base at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_789_threequarter",
+  "result": "pass",
+  "note": "Fingers open at f0, closed at f40; piece lifted; at f120 seated flat on base over block, slight yaw."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_592_agentview",
+  "result": "pass",
+  "note": "Piece held at f0; lifted, carried over base; seated on base over block at f120; gripper opened and raised."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_592_threequarter",
+  "result": "pass",
+  "note": "Block in base tilted at f0 (text does not claim it sits); piece held, lifted, seated flat at f120; gripper open, up."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_88_agentview",
+  "result": "pass",
+  "note": "Block in base; piece held at f0; goes up and over base; seated on base at f120, gripper still on it."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_88_threequarter",
+  "result": "pass",
+  "note": "Piece held at f0, rises (knob higher at f40 while nearer camera); carried over base; seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_241_agentview",
+  "result": "pass",
+  "note": "Block in base; piece held at f0; lifted and carried over base; seated over block at f120, gripper still holds."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_241_threequarter",
+  "result": "pass",
+  "note": "Piece held near table at f0; lifted, carried over base; seated flat on base at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_658_agentview",
+  "result": "pass",
+  "note": "Block in base; piece held at f0; lifted over base; seated at f120, fingers starting to open."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_658_threequarter",
+  "result": "pass",
+  "note": "Piece held at f0 (base partly hidden, block visible); lifted, carried over base; seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_0_agentview",
+  "result": "pass",
+  "note": "Block in base; fingers open at f0, closed at f40; piece lifted, carried over base, seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_0_threequarter",
+  "result": "pass",
+  "note": "Fingers open at f0, close by f40; piece lifted, carried over base; seated flat at f120, still gripped."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_22_agentview",
+  "result": "pass",
+  "note": "Block in base; fingers open at f0, closed at f40; piece lifted, carried over base; seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_22_threequarter",
+  "result": "pass",
+  "note": "Base partly hidden at f0 (agentview confirms block); fingers open then closed; piece lifted, seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_153_agentview",
+  "result": "pass",
+  "note": "Block in base; fingers open at f0, closed at f40; piece lifted, carried over base; seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_153_threequarter",
+  "result": "pass",
+  "note": "Fingers open at f0, closed at f40; piece lifted and carried; tilted at f100, seated flat at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_66_agentview",
+  "result": "pass",
+  "note": "Block in base; fingers open at f0, closed at f40; piece lifted, carried over base; seated on base at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_66_threequarter",
+  "result": "pass",
+  "note": "Fingers open at f0, closed at f40; lifted and carried; tilted at f100, seated flat on base at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_132_agentview",
+  "result": "pass",
+  "note": "Block in base; fingers open at f0, closed at f40; piece lifted, carried over base; seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_132_threequarter",
+  "result": "pass",
+  "note": "Fingers open at f0, closed at f40; lifted, carried over base; tilted at f100, seated flat at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_460_agentview",
+  "result": "pass",
+  "note": "Block in base; fingers open at f0, closed at f40; piece lifted, carried over base; seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_460_threequarter",
+  "result": "pass",
+  "note": "Fingers open at f0, closed at f40; piece lifted, carried over base; seated flat on base at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_197_agentview",
+  "result": "pass",
+  "note": "Block in base; piece held at f0; lifted, carried over base; seated over block at f120, gripper still on it."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_197_threequarter",
+  "result": "pass",
+  "note": "Piece held near table at f0; lifted, carried over base; seated flat on base at f100 and f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_307_agentview",
+  "result": "pass",
+  "note": "Block in base; piece held at f0; carried over base and set down; seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_307_threequarter",
+  "result": "pass",
+  "note": "Piece held at f0, rises slightly (knob higher at f40 while nearer camera); seated flat on base at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_482_agentview",
+  "result": "pass",
+  "note": "Block in base; piece held low in front at f0; lifted high, carried over base; seated at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_482_threequarter",
+  "result": "pass",
+  "note": "Piece held on table at f0; lifted, carried over base; seated on base at f120, gripper still holds."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_504_agentview",
+  "result": "pass",
+  "note": "Block in base; piece held at f0; lifted, carried, lowered onto base; seated, gripper open and raised at f120."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_504_threequarter",
+  "result": "pass",
+  "note": "Piece held at f0; lifted, carried over base; seated at f120; fingers open, gripper moved up."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_833_agentview",
+  "result": "pass",
+  "note": "Block in base; piece held at f0; lifted, carried, lowered; seated at f120, gripper open and raised."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_833_threequarter",
+  "result": "pass",
+  "note": "Piece held at f0; lifted, carried over base; seated at f120; gripper open, above piece."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_44_agentview",
+  "result": "pass",
+  "note": "Block in base; piece held at f0; lifted, carried over base; seated at f120, gripper open and raised."
+ },
+ {
+  "id": "mimicgen_three_piece_assembly_d0_demo_44_threequarter",
+  "result": "pass",
+  "note": "Piece held at f0; lifted, carried over base; seated flat at f120; fingers open, gripper moved up."
+ }
+]

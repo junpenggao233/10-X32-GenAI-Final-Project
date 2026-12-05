@@ -1,0 +1,346 @@
+{
+ "template": {
+  "coffee/29b5e61bfb": [
+   "mimicgen_coffee_d0_demo_219_agentview",
+   "mimicgen_coffee_d0_demo_417_agentview",
+   "mimicgen_coffee_d0_demo_570_agentview",
+   "mimicgen_coffee_d0_demo_219_threequarter",
+   "mimicgen_coffee_d0_demo_417_threequarter",
+   "mimicgen_coffee_d0_demo_570_threequarter"
+  ],
+  "coffee/91cd76f1b2": [
+   "mimicgen_coffee_d0_demo_0_agentview",
+   "mimicgen_coffee_d0_demo_175_agentview",
+   "mimicgen_coffee_d0_demo_702_agentview",
+   "mimicgen_coffee_d0_demo_0_threequarter",
+   "mimicgen_coffee_d0_demo_175_threequarter",
+   "mimicgen_coffee_d0_demo_702_threequarter"
+  ],
+  "coffee/e2f1f54d07": [
+   "mimicgen_coffee_d0_demo_329_agentview",
+   "mimicgen_coffee_d0_demo_592_agentview",
+   "mimicgen_coffee_d0_demo_12_agentview",
+   "mimicgen_coffee_d0_demo_22_threequarter",
+   "mimicgen_coffee_d0_demo_351_threequarter",
+   "mimicgen_coffee_d0_demo_614_threequarter"
+  ],
+  "coffee_preparation/15de9beba2": [
+   "mimicgen_coffee_preparation_d0_demo_132_agentview",
+   "mimicgen_coffee_preparation_d0_demo_373_agentview",
+   "mimicgen_coffee_preparation_d0_demo_460_agentview",
+   "mimicgen_coffee_preparation_d0_demo_132_threequarter",
+   "mimicgen_coffee_preparation_d0_demo_373_threequarter",
+   "mimicgen_coffee_preparation_d0_demo_460_threequarter"
+  ],
+  "coffee_preparation/6be670c49f": [
+   "mimicgen_coffee_preparation_d0_demo_329_agentview",
+   "mimicgen_coffee_preparation_d0_demo_658_agentview",
+   "mimicgen_coffee_preparation_d0_demo_175_agentview",
+   "mimicgen_coffee_preparation_d0_demo_329_threequarter",
+   "mimicgen_coffee_preparation_d0_demo_658_threequarter",
+   "mimicgen_coffee_preparation_d0_demo_175_threequarter"
+  ],
+  "coffee_preparation/f1ec6f6fb5": [
+   "mimicgen_coffee_preparation_d0_demo_0_agentview",
+   "mimicgen_coffee_preparation_d0_demo_351_agentview",
+   "mimicgen_coffee_preparation_d0_demo_592_agentview",
+   "mimicgen_coffee_preparation_d0_demo_0_threequarter",
+   "mimicgen_coffee_preparation_d0_demo_351_threequarter",
+   "mimicgen_coffee_preparation_d0_demo_592_threequarter"
+  ],
+  "hammer_cleanup/34241da001": [
+   "mimicgen_hammer_cleanup_d0_demo_439_agentview",
+   "mimicgen_hammer_cleanup_d0_demo_592_agentview",
+   "mimicgen_hammer_cleanup_d0_demo_702_agentview",
+   "mimicgen_hammer_cleanup_d0_demo_439_threequarter",
+   "mimicgen_hammer_cleanup_d0_demo_592_threequarter",
+   "mimicgen_hammer_cleanup_d0_demo_702_threequarter"
+  ],
+  "hammer_cleanup/c461157997": [
+   "mimicgen_hammer_cleanup_d0_demo_0_agentview",
+   "mimicgen_hammer_cleanup_d0_demo_153_agentview",
+   "mimicgen_hammer_cleanup_d0_demo_504_agentview",
+   "mimicgen_hammer_cleanup_d0_demo_0_threequarter",
+   "mimicgen_hammer_cleanup_d0_demo_153_threequarter",
+   "mimicgen_hammer_cleanup_d0_demo_504_threequarter"
+  ],
+  "hammer_cleanup/df1777de8f": [
+   "mimicgen_hammer_cleanup_d0_demo_22_agentview",
+   "mimicgen_hammer_cleanup_d0_demo_329_agentview",
+   "mimicgen_hammer_cleanup_d0_demo_636_agentview",
+   "mimicgen_hammer_cleanup_d0_demo_5_threequarter",
+   "mimicgen_hammer_cleanup_d0_demo_307_threequarter",
+   "mimicgen_hammer_cleanup_d0_demo_614_threequarter"
+  ],
+  "kitchen/0e925bf257": [
+   "mimicgen_kitchen_d0_demo_153_agentview",
+   "mimicgen_kitchen_d0_demo_197_agentview",
+   "mimicgen_kitchen_d0_demo_724_agentview",
+   "mimicgen_kitchen_d0_demo_153_threequarter",
+   "mimicgen_kitchen_d0_demo_197_threequarter",
+   "mimicgen_kitchen_d0_demo_724_threequarter"
+  ],
+  "kitchen/5ec5c726c1": [
+   "mimicgen_kitchen_d0_demo_22_agentview",
+   "mimicgen_kitchen_d0_demo_66_agentview",
+   "mimicgen_kitchen_d0_demo_592_agentview",
+   "mimicgen_kitchen_d0_demo_22_threequarter",
+   "mimicgen_kitchen_d0_demo_66_threequarter",
+   "mimicgen_kitchen_d0_demo_592_threequarter"
+  ],
+  "kitchen/c0fe3975b3": [
+   "mimicgen_kitchen_d0_demo_1_agentview",
+   "mimicgen_kitchen_d0_demo_548_agentview",
+   "mimicgen_kitchen_d0_demo_100_agentview",
+   "mimicgen_kitchen_d0_demo_1_threequarter",
+   "mimicgen_kitchen_d0_demo_548_threequarter",
+   "mimicgen_kitchen_d0_demo_100_threequarter"
+  ],
+  "kitchen/c90eaa8569": [
+   "mimicgen_kitchen_d0_demo_219_agentview",
+   "mimicgen_kitchen_d0_demo_329_agentview",
+   "mimicgen_kitchen_d0_demo_746_agentview",
+   "mimicgen_kitchen_d0_demo_219_threequarter",
+   "mimicgen_kitchen_d0_demo_329_threequarter",
+   "mimicgen_kitchen_d0_demo_746_threequarter"
+  ],
+  "kitchen/d661506369": [
+   "mimicgen_kitchen_d0_demo_263_agentview",
+   "mimicgen_kitchen_d0_demo_44_agentview",
+   "mimicgen_kitchen_d0_demo_460_agentview",
+   "mimicgen_kitchen_d0_demo_263_threequarter",
+   "mimicgen_kitchen_d0_demo_44_threequarter",
+   "mimicgen_kitchen_d0_demo_460_threequarter"
+  ],
+  "kitchen/d91df2abdd": [
+   "mimicgen_kitchen_d0_demo_88_agentview",
+   "mimicgen_kitchen_d0_demo_439_agentview",
+   "mimicgen_kitchen_d0_demo_482_agentview",
+   "mimicgen_kitchen_d0_demo_88_threequarter",
+   "mimicgen_kitchen_d0_demo_439_threequarter",
+   "mimicgen_kitchen_d0_demo_482_threequarter"
+  ],
+  "mug_cleanup/58ad95c655": [
+   "mimicgen_mug_cleanup_d0_demo_22_agentview",
+   "mimicgen_mug_cleanup_d0_demo_351_agentview",
+   "mimicgen_mug_cleanup_d0_demo_614_agentview",
+   "mimicgen_mug_cleanup_d0_demo_22_threequarter",
+   "mimicgen_mug_cleanup_d0_demo_351_threequarter",
+   "mimicgen_mug_cleanup_d0_demo_614_threequarter"
+  ],
+  "mug_cleanup/e168452bae": [
+   "mimicgen_mug_cleanup_d0_demo_0_agentview",
+   "mimicgen_mug_cleanup_d0_demo_263_agentview",
+   "mimicgen_mug_cleanup_d0_demo_482_agentview",
+   "mimicgen_mug_cleanup_d0_demo_0_threequarter",
+   "mimicgen_mug_cleanup_d0_demo_263_threequarter",
+   "mimicgen_mug_cleanup_d0_demo_482_threequarter"
+  ],
+  "square/8a2bb087f9": [
+   "mimicgen_square_d0_demo_0_agentview",
+   "mimicgen_square_d0_demo_329_agentview",
+   "mimicgen_square_d0_demo_599_agentview",
+   "mimicgen_square_d0_demo_0_threequarter",
+   "mimicgen_square_d0_demo_329_threequarter",
+   "mimicgen_square_d0_demo_599_threequarter"
+  ],
+  "stack/08182c2f47": [
+   "mimicgen_stack_d1_demo_10_agentview",
+   "mimicgen_stack_d0_demo_312_agentview",
+   "mimicgen_stack_d1_demo_572_agentview",
+   "mimicgen_stack_d1_demo_10_threequarter",
+   "mimicgen_stack_d0_demo_312_threequarter",
+   "mimicgen_stack_d1_demo_572_threequarter"
+  ],
+  "stack/5b61a3c0b4": [
+   "mimicgen_stack_d1_demo_379_agentview",
+   "mimicgen_stack_d1_demo_603_agentview",
+   "mimicgen_stack_d1_demo_815_agentview",
+   "mimicgen_stack_d1_demo_379_threequarter",
+   "mimicgen_stack_d1_demo_603_threequarter",
+   "mimicgen_stack_d1_demo_815_threequarter"
+  ],
+  "stack/8dfcc97037": [
+   "mimicgen_stack_d1_demo_0_agentview",
+   "mimicgen_stack_d1_demo_396_agentview",
+   "mimicgen_stack_d1_demo_634_agentview",
+   "mimicgen_stack_d1_demo_0_threequarter",
+   "mimicgen_stack_d1_demo_396_threequarter",
+   "mimicgen_stack_d1_demo_634_threequarter"
+  ],
+  "stack/bee7e8aa20": [
+   "mimicgen_stack_d0_demo_0_agentview",
+   "mimicgen_stack_d0_demo_292_agentview",
+   "mimicgen_stack_d0_demo_616_agentview",
+   "mimicgen_stack_d0_demo_0_threequarter",
+   "mimicgen_stack_d0_demo_285_threequarter",
+   "mimicgen_stack_d0_demo_616_threequarter"
+  ],
+  "stack/ea38acc249": [
+   "mimicgen_stack_d0_demo_39_agentview",
+   "mimicgen_stack_d0_demo_230_agentview",
+   "mimicgen_stack_d0_demo_432_agentview",
+   "mimicgen_stack_d0_demo_39_threequarter",
+   "mimicgen_stack_d0_demo_230_threequarter",
+   "mimicgen_stack_d0_demo_432_threequarter"
+  ],
+  "stack_three/2a58c0bdec": [
+   "mimicgen_stack_three_d0_demo_300_agentview",
+   "mimicgen_stack_three_d0_demo_395_agentview",
+   "mimicgen_stack_three_d0_demo_504_agentview",
+   "mimicgen_stack_three_d0_demo_300_threequarter",
+   "mimicgen_stack_three_d0_demo_395_threequarter",
+   "mimicgen_stack_three_d0_demo_504_threequarter"
+  ],
+  "stack_three/9f0cd14bdc": [
+   "mimicgen_stack_three_d0_demo_0_agentview",
+   "mimicgen_stack_three_d0_demo_241_agentview",
+   "mimicgen_stack_three_d0_demo_526_agentview",
+   "mimicgen_stack_three_d0_demo_0_threequarter",
+   "mimicgen_stack_three_d0_demo_241_threequarter",
+   "mimicgen_stack_three_d0_demo_526_threequarter"
+  ],
+  "threading/72131e6ac1": [
+   "mimicgen_threading_d0_demo_22_agentview",
+   "mimicgen_threading_d0_demo_153_agentview",
+   "mimicgen_threading_d0_demo_548_agentview",
+   "mimicgen_threading_d0_demo_22_threequarter",
+   "mimicgen_threading_d0_demo_110_threequarter",
+   "mimicgen_threading_d0_demo_548_threequarter"
+  ],
+  "threading/cc77c1e99c": [
+   "mimicgen_threading_d0_demo_0_agentview",
+   "mimicgen_threading_d0_demo_351_agentview",
+   "mimicgen_threading_d0_demo_724_agentview",
+   "mimicgen_threading_d0_demo_0_threequarter",
+   "mimicgen_threading_d0_demo_351_threequarter",
+   "mimicgen_threading_d0_demo_724_threequarter"
+  ],
+  "three_piece_assembly/1ed984e092": [
+   "mimicgen_three_piece_assembly_d0_demo_197_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_307_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_482_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_197_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_307_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_482_threequarter"
+  ],
+  "three_piece_assembly/31ad3b3b99": [
+   "mimicgen_three_piece_assembly_d0_demo_0_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_22_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_153_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_0_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_22_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_153_threequarter"
+  ],
+  "three_piece_assembly/51a41b5a9c": [
+   "mimicgen_three_piece_assembly_d0_demo_66_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_132_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_460_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_66_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_132_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_460_threequarter"
+  ],
+  "three_piece_assembly/9b763f5990": [
+   "mimicgen_three_piece_assembly_d0_demo_88_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_241_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_658_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_88_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_241_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_658_threequarter"
+  ],
+  "three_piece_assembly/a73163264f": [
+   "mimicgen_three_piece_assembly_d0_demo_548_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_680_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_702_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_548_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_680_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_702_threequarter"
+  ],
+  "three_piece_assembly/aeaca0122a": [
+   "mimicgen_three_piece_assembly_d0_demo_110_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_811_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_855_agentview",
+   "mimicgen_three_piece_assembly_d0_demo_110_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_811_threequarter",
+   "mimicgen_three_piece_assembly_d0_demo_855_threequarter"
+  ]
+ },
+ "clip": [
+  "mimicgen_coffee_d0_demo_132_agentview",
+  "mimicgen_coffee_d0_demo_132_threequarter",
+  "mimicgen_coffee_d0_demo_373_agentview",
+  "mimicgen_coffee_d0_demo_373_threequarter",
+  "mimicgen_coffee_d0_demo_855_agentview",
+  "mimicgen_coffee_d0_demo_855_threequarter",
+  "mimicgen_coffee_d0_demo_88_agentview",
+  "mimicgen_coffee_d0_demo_88_threequarter",
+  "mimicgen_coffee_d0_demo_789_agentview",
+  "mimicgen_coffee_d0_demo_789_threequarter",
+  "mimicgen_coffee_d0_demo_307_agentview",
+  "mimicgen_coffee_d0_demo_307_threequarter",
+  "mimicgen_coffee_d0_demo_504_agentview",
+  "mimicgen_coffee_d0_demo_504_threequarter",
+  "mimicgen_coffee_d0_demo_746_agentview",
+  "mimicgen_coffee_d0_demo_746_threequarter",
+  "mimicgen_coffee_preparation_d0_demo_153_agentview",
+  "mimicgen_coffee_preparation_d0_demo_153_threequarter",
+  "mimicgen_coffee_preparation_d0_demo_680_agentview",
+  "mimicgen_coffee_preparation_d0_demo_680_threequarter",
+  "mimicgen_coffee_preparation_d0_demo_789_agentview",
+  "mimicgen_coffee_preparation_d0_demo_789_threequarter",
+  "mimicgen_coffee_preparation_d0_demo_22_agentview",
+  "mimicgen_coffee_preparation_d0_demo_22_threequarter",
+  "mimicgen_coffee_preparation_d0_demo_110_agentview",
+  "mimicgen_coffee_preparation_d0_demo_110_threequarter",
+  "mimicgen_coffee_preparation_d0_demo_263_agentview",
+  "mimicgen_coffee_preparation_d0_demo_263_threequarter",
+  "mimicgen_kitchen_d0_demo_0_agentview",
+  "mimicgen_kitchen_d0_demo_0_threequarter",
+  "mimicgen_mug_cleanup_d0_demo_789_agentview",
+  "mimicgen_mug_cleanup_d0_demo_789_threequarter",
+  "mimicgen_mug_cleanup_d0_demo_767_agentview",
+  "mimicgen_mug_cleanup_d0_demo_767_threequarter",
+  "mimicgen_square_d0_demo_307_agentview",
+  "mimicgen_square_d0_demo_307_threequarter",
+  "mimicgen_stack_d0_demo_727_agentview",
+  "mimicgen_stack_d0_demo_727_threequarter",
+  "mimicgen_stack_d0_demo_261_agentview",
+  "mimicgen_stack_d0_demo_261_threequarter",
+  "mimicgen_stack_d1_demo_333_agentview",
+  "mimicgen_stack_d1_demo_333_threequarter",
+  "mimicgen_stack_d1_demo_220_agentview",
+  "mimicgen_stack_d1_demo_220_threequarter",
+  "mimicgen_stack_d1_demo_701_agentview",
+  "mimicgen_stack_d1_demo_701_threequarter",
+  "mimicgen_stack_d0_demo_185_agentview",
+  "mimicgen_stack_d0_demo_185_threequarter",
+  "mimicgen_stack_d0_demo_782_agentview",
+  "mimicgen_stack_d0_demo_782_threequarter",
+  "mimicgen_stack_three_d0_demo_285_agentview",
+  "mimicgen_stack_three_d0_demo_285_threequarter",
+  "mimicgen_stack_three_d0_demo_197_agentview",
+  "mimicgen_stack_three_d0_demo_197_threequarter",
+  "mimicgen_stack_three_d0_demo_899_agentview",
+  "mimicgen_stack_three_d0_demo_899_threequarter",
+  "mimicgen_stack_three_d0_demo_219_agentview",
+  "mimicgen_stack_three_d0_demo_219_threequarter",
+  "mimicgen_threading_d0_demo_219_agentview",
+  "mimicgen_threading_d0_demo_219_threequarter",
+  "mimicgen_three_piece_assembly_d0_demo_592_agentview",
+  "mimicgen_three_piece_assembly_d0_demo_592_threequarter",
+  "mimicgen_three_piece_assembly_d0_demo_504_agentview",
+  "mimicgen_three_piece_assembly_d0_demo_504_threequarter",
+  "mimicgen_three_piece_assembly_d0_demo_833_agentview",
+  "mimicgen_three_piece_assembly_d0_demo_833_threequarter",
+  "mimicgen_three_piece_assembly_d0_demo_373_agentview",
+  "mimicgen_three_piece_assembly_d0_demo_373_threequarter",
+  "mimicgen_three_piece_assembly_d0_demo_789_agentview",
+  "mimicgen_three_piece_assembly_d0_demo_789_threequarter",
+  "mimicgen_three_piece_assembly_d0_demo_44_agentview",
+  "mimicgen_three_piece_assembly_d0_demo_44_threequarter",
+  "mimicgen_three_piece_assembly_d0_demo_175_agentview",
+  "mimicgen_three_piece_assembly_d0_demo_175_threequarter",
+  "mimicgen_three_piece_assembly_d0_demo_570_agentview",
+  "mimicgen_three_piece_assembly_d0_demo_570_threequarter"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "_comment": "Whole-word replacements in LIBERO instructions so that colour words match the rendered objects. '*' applies to every family. Each entry is added only after looking at frames of that family. The original instruction is kept in the manifest as instruction_original.",
+ "*": {
+  "black bowl": "bowl",
+  "black bowls": "bowls"
+ },
+ "libero_spatial": {
+  "from table center": "from the center of the table"
+ }
+}
